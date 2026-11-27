@@ -1,0 +1,278 @@
+{
+  "@@locale": "en",
+  "appName": "Draw Music: Melody Maker",
+  "appShortName": "Draw Music",
+  "appTagline": "Draw a line, hear a melody",
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get Started",
+  "onboardingTitle1": "Draw a melody",
+  "onboardingBody1": "Turn every stroke into sound.",
+  "onboardingFeatureDraw": "Draw freely",
+  "onboardingFeatureHear": "Hear it",
+  "onboardingFeatureFun": "Have fun",
+  "onboardingTitle2": "Create your way",
+  "onboardingBody2": "Try flowing lines or playful pixels.",
+  "onboardingFeatureSwitch": "Switch modes",
+  "onboardingTitle3": "Make it yours",
+  "onboardingBody3": "Pick a template, colors and instruments.",
+  "onboardingFeatureTemplates": "Templates",
+  "onboardingFeatureColors": "Colors",
+  "onboardingFeatureInstruments": "Instruments",
+  "tabHome": "Home",
+  "tabLibrary": "Library",
+  "tabDrafts": "Drafts",
+  "tabSettings": "Settings",
+  "startCreating": "Start Creating",
+  "modeLine": "Line",
+  "modePixel": "Pixel",
+  "sectionTrend": "Trend",
+  "sectionFunIdeas": "Fun Ideas",
+  "newMelodyTitle": "New melody",
+  "newMelodySubtitle": "Pick a mode and an instrument for your first stroke",
+  "startDrawing": "Start drawing",
+  "bpmUnit": "{bpm} BPM",
+  "@bpmUnit": {
+    "placeholders": {
+      "bpm": {
+        "type": "int"
+      }
+    }
+  },
+  "filterAll": "All",
+  "filterAudioWav": "Audio (WAV)",
+  "filterMidi": "MIDI",
+  "itemsCount": "{count} items",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noExportsTitle": "No exports yet",
+  "noExportsBody": "Tap Export inside any drawing to save WAV audio or MIDI notes.",
+  "noDraftsTitle": "No drafts saved yet",
+  "noDraftsBody": "Start a new drawing from Home and save it to continue editing anytime.",
+  "untitledMelody": "Untitled Melody",
+  "sectionGeneral": "General",
+  "language": "Language",
+  "chooseLanguage": "Choose the language",
+  "systemDefaultLanguage": "System Default",
+  "apply": "Apply",
+  "sectionSupport": "Support",
+  "shareApp": "Share app",
+  "shareAppText": "Draw a line, hear a melody with Draw Music: Melody Maker!",
+  "privacyPolicy": "Privacy Policy",
+  "appVersion": "APP VERSION {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "unlockFeatureTitle": "Unlock {feature}",
+  "@unlockFeatureTitle": {
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      }
+    }
+  },
+  "unlockFeatureBody": "Watch {total} short videos ({watched}/{total} completed) to unlock {feature} permanently.",
+  "@unlockFeatureBody": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      },
+      "watched": {
+        "type": "int"
+      },
+      "feature": {
+        "type": "String"
+      }
+    }
+  },
+  "watchedProgress": "{watched} / {total} watched",
+  "@watchedProgress": {
+    "placeholders": {
+      "watched": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "loadingAd": "Loading Ad...",
+  "watchShortVideoProgress": "Watch Short Video ({watched}/{total})",
+  "@watchShortVideoProgress": {
+    "placeholders": {
+      "watched": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "notNow": "Not now",
+  "rewardWatchFullVideo": "Watch the entire video to count toward unlocking. Try again when ready.",
+  "rewardMobileOnly": "Rewarded ads are available on iOS and Android devices.",
+  "rewardVideosRemaining": "{count, plural, =1{Great! 1 more short video left to unlock.} other{Great! {count} more short videos left to unlock.}}",
+  "@rewardVideosRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "watchAdsToUnlockTooltip": "{feature} (Watch {total} ads to unlock)",
+  "@watchAdsToUnlockTooltip": {
+    "placeholders": {
+      "feature": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "exportButton": "Export",
+  "wobblyLinesOn": "Wobbly lines: on",
+  "wobblyLinesOff": "Wobbly lines: off",
+  "gridOn": "Grid: on",
+  "gridOff": "Grid: off",
+  "drawTypeTitle": "Draw Type",
+  "lineSubtitle": "Freehand strokes",
+  "pixelSubtitle": "Playful cubes",
+  "backingBeatsTitle": "Backing Beats",
+  "clearAll": "Clear all",
+  "beatDrumKit": "Drum kit",
+  "beatBass": "Bass",
+  "beatArpeggio": "Arpeggio",
+  "drumLayers": "Drum Layers",
+  "drumKick": "Kick",
+  "drumSnare": "Snare",
+  "drumClap": "Clap",
+  "drumHiHat": "Hi-hat",
+  "drumHiHatEighths": "Hi-hat 8ths",
+  "drumOpenHat": "Open hat",
+  "drumTom": "Tom",
+  "keyTitle": "Key",
+  "musicalScaleTitle": "Musical Scale",
+  "scaleTooltip": "Scale ({scale})",
+  "@scaleTooltip": {
+    "placeholders": {
+      "scale": {
+        "type": "String"
+      }
+    }
+  },
+  "backgroundTitle": "Background",
+  "canvasBackgroundTitle": "Canvas Background",
+  "noBackground": "No background",
+  "bgTabColor": "Color",
+  "bgTabGradient": "Gradient",
+  "bgTabPhoto": "Photo",
+  "gallery": "Gallery",
+  "backgroundNumber": "Background #{number}",
+  "@backgroundNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "opacity": "Opacity",
+  "eraser": "Eraser",
+  "strokeSizeTitle": "Stroke Size",
+  "strokeSizeTooltip": "Stroke size: {size}",
+  "@strokeSizeTooltip": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "zoomReset": "{scale}x Reset",
+  "@zoomReset": {
+    "placeholders": {
+      "scale": {
+        "type": "String"
+      }
+    }
+  },
+  "exportSheetTitle": "Export your little creation.",
+  "exportSheetSubtitle": "Everything is created on this device.",
+  "exportWavTitle": "Audio recording (WAV)",
+  "exportWavSubtitle": "One loop + release tail (44.1 kHz)",
+  "exportMidiTitle": "Music notes (MIDI)",
+  "exportMidiSubtitle": "Standard .mid file for DAWs",
+  "saveDraftTitle": "Save Draft",
+  "saveDraftSubtitle": "Reusable project in your Drafts tab",
+  "projectSaved": "Project saved",
+  "exportedToLibrary": "{format} exported to Library",
+  "@exportedToLibrary": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "share": "Share",
+  "refreshDrawingTitle": "Refresh Drawing?",
+  "refreshDrawingBody": "Clear this drawing. This action cannot be undone.",
+  "keepIt": "Keep It",
+  "clear": "Clear",
+  "exitProjectTitle": "Exit the project",
+  "exitProjectBody": "Your project will be saved before you leave this screen.",
+  "stay": "Stay",
+  "saveAndExit": "Save & Exit",
+  "instSoftKey": "Soft Key",
+  "instMarimba": "Marimba",
+  "instWarmSynth": "Warm Synth",
+  "instBells": "Bells",
+  "instPluck": "Pluck",
+  "instFlute": "Flute",
+  "instStrings": "Strings",
+  "instChime": "Chime",
+  "instBass": "Bass",
+  "instEightBit": "8-Bit",
+  "instSynthBass": "Synth Bass",
+  "instGuitar": "Guitar",
+  "instSaxophone": "Saxophone",
+  "brushPen": "Pen",
+  "brushPencil": "Pencil",
+  "brushMarker": "Marker",
+  "brushSpray": "Spray",
+  "brushDotted": "Dotted",
+  "brushPaintbrush": "Paintbrush",
+  "sizeExtraSmall": "Extra small",
+  "sizeSmall": "Small",
+  "sizeMedium": "Medium",
+  "sizeLarge": "Large",
+  "sizeExtraLarge": "Extra large",
+  "sizeHuge": "Huge",
+  "scalePentatonic": "Pentatonic",
+  "scaleMajor": "Major",
+  "scaleMinor": "Minor",
+  "scaleBlues": "Blues",
+  "scaleChromatic": "Chromatic",
+  "scaleMinorPentatonic": "Minor Pentatonic",
+  "scaleHarmonicMinor": "Harmonic Minor",
+  "scaleDorian": "Dorian",
+  "scalePhrygian": "Phrygian",
+  "scaleLydian": "Lydian",
+  "scaleMixolydian": "Mixolydian",
+  "tplMushroom": "Mushroom Pop",
+  "tplSaucer": "Flying Saucer",
+  "tplSailboat": "Sailboat Breeze",
+  "tplPixelArcade": "8-Bit Arcade",
+  "tplSunsetWaves": "Sunset Waves",
+  "tplStarryChimes": "Starry Chimes",
+  "tplJazzCat": "Midnight Sax",
+  "tplPixelHeart": "Pixel Heartbeat",
+  "rateApp": "Rate App"
+}

@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (pt-BR) */
+"CFBundleDisplayName" = "Draw Music: Criar Melodias";
+"CFBundleName" = "Draw Music: Criar Melodias";
+"NSPhotoLibraryUsageDescription" = "Draw Music usa sua galeria para escolher um fundo personalizado para a tela.";
+"NSUserTrackingUsageDescription" = "Este identificador ajuda a exibir anúncios mais relevantes e manter o Draw Music gratuito.";

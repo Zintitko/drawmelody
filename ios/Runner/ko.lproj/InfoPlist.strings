@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (ko) */
+"CFBundleDisplayName" = "Draw Music: 멜로디 메이커";
+"CFBundleName" = "Draw Music: 멜로디 메이커";
+"NSPhotoLibraryUsageDescription" = "Draw Music은 사용자 지정 캔버스 배경을 선택하기 위해 사진 보관함에 접근합니다.";
+"NSUserTrackingUsageDescription" = "이 식별자는 더 관련성 높은 광고를 제공하고 Draw Music을 무료로 유지하는 데 사용됩니다.";

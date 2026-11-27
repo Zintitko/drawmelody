@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (zh-Hant) */
+"CFBundleDisplayName" = "畫音樂：旋律創作器";
+"CFBundleName" = "畫音樂：旋律創作器";
+"NSPhotoLibraryUsageDescription" = "「畫音樂」需要存取您的相簿，讓您挑選自訂畫布背景。";
+"NSUserTrackingUsageDescription" = "此識別碼將用於提供更相關的廣告，並維持「畫音樂」免費使用。";

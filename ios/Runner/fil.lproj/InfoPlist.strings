@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (fil) */
+"CFBundleDisplayName" = "Draw Music: Gawa ng Melodiya";
+"CFBundleName" = "Draw Music: Gawa ng Melodiya";
+"NSPhotoLibraryUsageDescription" = "Ginagamit ng Draw Music ang iyong photo library para makapili ng sariling background sa canvas.";
+"NSUserTrackingUsageDescription" = "Ginagamit ang identifier na ito para magpakita ng mas akmang ad at mapanatiling libre ang Draw Music.";

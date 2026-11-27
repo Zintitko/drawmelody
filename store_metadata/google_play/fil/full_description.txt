@@ -1,0 +1,6 @@
+Gumuhit ng linya, makinig ng melodiya! Ginagawa ng Draw Music: Gawa ng Melodiya na totoong musika ang bawat guhit mo sa ilang segundo lang.
+
+• DALAWANG MODE: Malayang linya o makulay na Pixel grid.
+• 13 INSTRUMENTO: Soft Key, Gitara, Bass, 8-Bit, Marimba, Plawta, Strings, Saxophone at Synth.
+• BACKING BEATS AT 11 ISKALA: Laging nasa tono ang bawat guhit.
+• EXPORT WAV & MIDI: I-save at ibahagi ang kanta mo offline.

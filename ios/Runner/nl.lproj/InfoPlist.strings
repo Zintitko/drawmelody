@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (nl) */
+"CFBundleDisplayName" = "Draw Music: Melodiemaker";
+"CFBundleName" = "Draw Music: Melodiemaker";
+"NSPhotoLibraryUsageDescription" = "Draw Music gebruikt je fotobibliotheek zodat je een eigen canvasachtergrond kunt kiezen.";
+"NSUserTrackingUsageDescription" = "Deze ID wordt gebruikt om relevantere advertenties te tonen en Draw Music gratis te houden.";

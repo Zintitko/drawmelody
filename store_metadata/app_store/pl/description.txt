@@ -1,0 +1,4 @@
+Narysuj linię, usłysz melodię! Draw Music zamienia Twoje rysunki w prawdziwą muzykę w kilka sekund.
+
+• TRYB LINII I PIKSELI, 13 instrumentów, bity perkusyjne i 11 skal muzycznych.
+• Eksportuj audio WAV (44,1 kHz) i pliki MIDI (.mid) bezpośrednio na urządzeniu.

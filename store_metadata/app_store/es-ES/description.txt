@@ -1,0 +1,6 @@
+Dibuja una línea y escucha una melodía. Draw Music convierte tus trazos y bocetos en canciones reales al instante.
+
+• MODO LÍNEA Y MODO PÍXEL: Dibuja libremente o crea patrones rítmicos en cuadrícula.
+• 13 INSTRUMENTOS EXPRESIVOS: Teclado, Guitarra, Bajo, 8-Bit, Marimba, Flauta, Cuerdas, Saxofón y Sintetizador.
+• RITMOS Y ESCALAS: Añade batería, bajo y arpegios siempre afinados en 11 escalas musicales.
+• EXPORTACIÓN WAV Y MIDI: Guarda tus creaciones en alta calidad directamente en tu dispositivo.

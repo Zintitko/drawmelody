@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (ja) */
+"CFBundleDisplayName" = "Draw Music：メロディメーカー";
+"CFBundleName" = "Draw Music：メロディメーカー";
+"NSPhotoLibraryUsageDescription" = "Draw Music はカスタムキャンバス背景を選択するために写真ライブラリを使用します。";
+"NSUserTrackingUsageDescription" = "この識別子は関連性の高い広告の表示と Draw Music の無料提供維持に使用されます。";

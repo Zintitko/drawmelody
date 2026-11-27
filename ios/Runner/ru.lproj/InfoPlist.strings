@@ -1,0 +1,5 @@
+/* Localized Info.plist strings (ru) */
+"CFBundleDisplayName" = "Draw Music: Создатель Мелодий";
+"CFBundleName" = "Draw Music: Создатель Мелодий";
+"NSPhotoLibraryUsageDescription" = "Draw Music использует фотогалерею, чтобы вы могли выбрать свой фон для холста.";
+"NSUserTrackingUsageDescription" = "Этот идентификатор используется для показа более релевантной рекламы и бесплатной работы Draw Music.";

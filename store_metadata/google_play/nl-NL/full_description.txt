@@ -1,0 +1,4 @@
+Teken een lijn, hoor een melodie! Draw Music verandert je tekeningen in seconden in echte muziek.
+
+• LIJN- & PIXELMODUS, 13 instrumenten, begeleidingsbeats en 11 toonladders.
+• Exporteer 44,1 kHz WAV-audio en MIDI (.mid) offline op je apparaat.
