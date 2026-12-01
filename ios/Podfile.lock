@@ -1,87 +1,6 @@
 PODS:
   - app_tracking_transparency (0.0.1):
     - Flutter
-  - AppMetricaCore (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaEncodingUtils (= 5.16.1)
-    - AppMetricaFMDB (= 5.16.1)
-    - AppMetricaHostState (= 5.16.1)
-    - AppMetricaIdentifiers (= 5.16.1)
-    - AppMetricaKeychain (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-    - AppMetricaNetwork (= 5.16.1)
-    - AppMetricaPlatform (= 5.16.1)
-    - AppMetricaProtobuf (= 5.16.1)
-    - AppMetricaProtobufUtils (= 5.16.1)
-    - AppMetricaStorageUtils (= 5.16.1)
-  - AppMetricaCoreExtension (5.16.1):
-    - AppMetricaCore (= 5.16.1)
-    - AppMetricaStorageUtils (= 5.16.1)
-  - AppMetricaCoreUtils (5.16.1):
-    - AppMetricaLog (= 5.16.1)
-  - AppMetricaCrashes (5.16.1):
-    - AppMetricaCore (= 5.16.1)
-    - AppMetricaCoreExtension (= 5.16.1)
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaEncodingUtils (= 5.16.1)
-    - AppMetricaHostState (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-    - AppMetricaPlatform (= 5.16.1)
-    - AppMetricaProtobufUtils (= 5.16.1)
-    - AppMetricaStorageUtils (= 5.16.1)
-    - KSCrash/Recording (< 2.2.0, >= 2.1.0)
-  - AppMetricaEncodingUtils (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-    - AppMetricaPlatform (= 5.16.1)
-  - AppMetricaFMDB (5.16.1)
-  - AppMetricaHostState (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-  - AppMetricaIdentifiers (5.16.1):
-    - AppMetricaKeychain (= 5.16.1)
-    - AppMetricaLogSwift (= 5.16.1)
-    - AppMetricaPlatform (= 5.16.1)
-    - AppMetricaStorageUtils (= 5.16.1)
-    - AppMetricaSynchronization (= 5.16.1)
-  - AppMetricaKeychain (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-    - AppMetricaStorageUtils (= 5.16.1)
-  - AppMetricaLibraryAdapter (5.16.1):
-    - AppMetricaCore (= 5.16.1)
-    - AppMetricaCoreExtension (= 5.16.1)
-  - AppMetricaLog (5.16.1)
-  - AppMetricaLogSwift (5.16.1):
-    - AppMetricaLog (= 5.16.1)
-  - AppMetricaNetwork (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-    - AppMetricaPlatform (= 5.16.1)
-  - AppMetricaPlatform (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-  - AppMetricaProtobuf (5.16.1)
-  - AppMetricaProtobufUtils (5.16.1):
-    - AppMetricaProtobuf (= 5.16.1)
-  - AppMetricaStorageUtils (5.16.1):
-    - AppMetricaCoreUtils (= 5.16.1)
-    - AppMetricaLog (= 5.16.1)
-  - AppMetricaSynchronization (5.16.1):
-    - AppMetricaLogSwift (= 5.16.1)
-  - DivKit (30.33.0):
-    - DivKit_LayoutKit (= 30.33.0)
-    - DivKit_Serialization (= 30.33.0)
-    - VGSL (~> 6.0)
-  - DivKit_LayoutKit (30.33.0):
-    - DivKit_LayoutKitInterface (= 30.33.0)
-    - VGSL (~> 6.0)
-  - DivKit_LayoutKitInterface (30.33.0):
-    - VGSL (~> 6.0)
-  - DivKit_Serialization (30.33.0):
-    - VGSL (~> 6.0)
-  - DivKitBinaryCompatibilityFacade (4.5.0):
-    - DivKit (~> 30.9)
   - Flutter (1.0.0)
   - flutter_pcm_sound (0.0.1):
     - Flutter
@@ -94,11 +13,6 @@ PODS:
   - GoogleUserMessagingPlatform (3.1.0)
   - image_picker_ios (0.0.1):
     - Flutter
-  - KSCrash/Core (2.1.2)
-  - KSCrash/Recording (2.1.2):
-    - KSCrash/RecordingCore
-  - KSCrash/RecordingCore (2.1.2):
-    - KSCrash/Core
   - share_plus (0.0.1):
     - Flutter
   - shared_preferences_foundation (0.0.1):
@@ -106,27 +20,9 @@ PODS:
     - FlutterMacOS
   - url_launcher_ios (0.0.1):
     - Flutter
-  - VGSL (6.28.0):
-    - VGSLFundamentals (= 6.28.0)
-    - VGSLNetworking (= 6.28.0)
-    - VGSLUI (= 6.28.0)
-  - VGSLFundamentals (6.28.0)
-  - VGSLNetworking (6.28.0):
-    - VGSLFundamentals (= 6.28.0)
-    - VGSLUI (= 6.28.0)
-  - VGSLUI (6.28.0):
-    - VGSLFundamentals (= 6.28.0)
   - webview_flutter_wkwebview (0.0.1):
     - Flutter
     - FlutterMacOS
-  - yandex_mobileads (7.7.0):
-    - Flutter
-    - YandexMobileAds (~> 7.8.0)
-  - YandexMobileAds (7.8.1):
-    - AppMetricaCore (< 6.0.0, >= 5.8.0)
-    - AppMetricaCrashes (< 6.0.0, >= 5.8.0)
-    - AppMetricaLibraryAdapter (< 6.0.0, >= 5.8.0)
-    - DivKitBinaryCompatibilityFacade (= 4.5.0)
 
 DEPENDENCIES:
   - app_tracking_transparency (from `.symlinks/plugins/app_tracking_transparency/ios`)
@@ -138,41 +34,11 @@ DEPENDENCIES:
   - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
   - url_launcher_ios (from `.symlinks/plugins/url_launcher_ios/ios`)
   - webview_flutter_wkwebview (from `.symlinks/plugins/webview_flutter_wkwebview/darwin`)
-  - yandex_mobileads (from `.symlinks/plugins/yandex_mobileads/ios`)
 
 SPEC REPOS:
   trunk:
-    - AppMetricaCore
-    - AppMetricaCoreExtension
-    - AppMetricaCoreUtils
-    - AppMetricaCrashes
-    - AppMetricaEncodingUtils
-    - AppMetricaFMDB
-    - AppMetricaHostState
-    - AppMetricaIdentifiers
-    - AppMetricaKeychain
-    - AppMetricaLibraryAdapter
-    - AppMetricaLog
-    - AppMetricaLogSwift
-    - AppMetricaNetwork
-    - AppMetricaPlatform
-    - AppMetricaProtobuf
-    - AppMetricaProtobufUtils
-    - AppMetricaStorageUtils
-    - AppMetricaSynchronization
-    - DivKit
-    - DivKit_LayoutKit
-    - DivKit_LayoutKitInterface
-    - DivKit_Serialization
-    - DivKitBinaryCompatibilityFacade
     - Google-Mobile-Ads-SDK
     - GoogleUserMessagingPlatform
-    - KSCrash
-    - VGSL
-    - VGSLFundamentals
-    - VGSLNetworking
-    - VGSLUI
-    - YandexMobileAds
 
 EXTERNAL SOURCES:
   app_tracking_transparency:
@@ -193,52 +59,20 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/url_launcher_ios/ios"
   webview_flutter_wkwebview:
     :path: ".symlinks/plugins/webview_flutter_wkwebview/darwin"
-  yandex_mobileads:
-    :path: ".symlinks/plugins/yandex_mobileads/ios"
 
 SPEC CHECKSUMS:
   app_tracking_transparency: 3d84f147f67ca82d3c15355c36b1fa6b66ca7c92
-  AppMetricaCore: 711814df28f1b75f2232ecd798a60fb0fdc826db
-  AppMetricaCoreExtension: 6b5ada2b539ad31349de6d5ac15e808b17fd836c
-  AppMetricaCoreUtils: 5a922f36177a944d58f8a84207efd6d6cf673e83
-  AppMetricaCrashes: 786301661b91df021946a6e648e6d2f11ba22604
-  AppMetricaEncodingUtils: 1fc6d2e91e9048f83df7c2724b58d2e9d5cef054
-  AppMetricaFMDB: 005ff44f17f5b534e3c54cc7ffefbe480f37c254
-  AppMetricaHostState: f7f3d6647364c8681601f27e881bf05808445eae
-  AppMetricaIdentifiers: 2bde45276896ffd749017f23d8e76b0ccb14c790
-  AppMetricaKeychain: 0c76fbc8239f8a383418416bbc0ea52f8b25f84f
-  AppMetricaLibraryAdapter: 1b3bac2303ac741e71f930fb267427e0cc6196a8
-  AppMetricaLog: 1416c93d803f89a615c6b523a6d97981acd757f6
-  AppMetricaLogSwift: 1f94dba530a8119cee8458501980f7cdaf1b50d8
-  AppMetricaNetwork: d0a11751b42870ad89e6cb72ad93f39390a2b969
-  AppMetricaPlatform: fd1aa3684ef55817e0303327cae6201e65770ee3
-  AppMetricaProtobuf: ed13c8fbc7e17a0f8385f8f676b7736322fc776a
-  AppMetricaProtobufUtils: ff838fedd01329be068074e877a5e0db207d74ee
-  AppMetricaStorageUtils: 11812b909635f3c301018433a563af86e1e9f6cb
-  AppMetricaSynchronization: 4519548e7cc60ea726dd7413afad5ebf3978c71d
-  DivKit: 5b176400aa1667fddc9fb30530f1c5a5ef93a7e5
-  DivKit_LayoutKit: 052ae0577535f6be202aeb64184fe98bcda1972c
-  DivKit_LayoutKitInterface: d6f4493c7bf5823f989795a2189934541596df3b
-  DivKit_Serialization: 37160aa27d0be33347d24d2667af886c5b66cc27
-  DivKitBinaryCompatibilityFacade: 3de9fa5c024e2a8c1b798711c4c9aafd0be9b5c8
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
   flutter_pcm_sound: e9c2f6ce580eefcab2af46763f0354484d5c4ac8
   Google-Mobile-Ads-SDK: 14f57f2dc33532a24db288897e26494640810407
   google_mobile_ads: 16ad301354fa6a7ea55770c6254bd4339bf8558b
   GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
   image_picker_ios: 872ad7b7cb44bf470e7324191b51ee0e26f45cb9
-  KSCrash: bd950ede6c40a50bfc9f246c38a7f3408705fa3c
   share_plus: eccd7beb7cea61271aeed1800e8ccb2b952c0c7f
   shared_preferences_foundation: 7036424c3d8ec98dfe75ff1667cb0cd531ec82bb
   url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
-  VGSL: 459a7561a2002f9698e58cacfa2888708010ba78
-  VGSLFundamentals: 55fbbcdf3073dc2384905017f8e2a43fca1f3707
-  VGSLNetworking: ef1ee8f8e2632aaeb742bc576f9dd881e34e0db6
-  VGSLUI: 3e1966b09a48dd4bd874fee3b29948e8a5c449ee
   webview_flutter_wkwebview: 8ebf4fded22593026f7dbff1fbff31ea98573c8d
-  yandex_mobileads: a5818400456b785b6b096020756efb59330b9035
-  YandexMobileAds: fe4d551b7858e31bf9937efec1d2b868b05c2eae
 
-PODFILE CHECKSUM: e9ccea91f694bd49e4ff71a19f69058462e23045
+PODFILE CHECKSUM: 7ddf75969adc6f0be4ab3bffe64fdb46bfa62209
 
 COCOAPODS: 1.17.0

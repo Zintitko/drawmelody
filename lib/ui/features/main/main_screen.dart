@@ -55,7 +55,6 @@ class _MainScreenState extends State<MainScreen> {
     );
     if (changed == true && mounted) {
       setState(() => _refreshTick++);
-      unawaited(widget.adManager.showInterstitialIfAllowed());
     }
   }
 

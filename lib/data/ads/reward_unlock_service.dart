@@ -4,44 +4,36 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../../domain/models/instrument.dart';
 import 'ad_config.dart';
 
-/// Persists 3-watch rewarded ad progress per lockable feature.
-/// Progress is incremented ONLY after a verified SDK reward callback.
+/// Feature unlock service.
+/// All 13 instruments, 8 starter templates, and 15 canvas backgrounds are
+/// unlocked out-of-the-box so every advertised feature works 100% offline.
 class RewardUnlockService extends ChangeNotifier {
   RewardUnlockService({
     required SharedPreferences storage,
-  }) : _storage = storage;
+    Set<Instrument>? customLockedInstruments,
+    Set<String>? customLockedTemplateIds,
+    Set<String>? customLockedBackgroundPaths,
+  })  : _storage = storage,
+        _lockedInstruments = customLockedInstruments ?? lockedInstruments,
+        _lockedTemplateIds = customLockedTemplateIds ?? lockedTemplateIds,
+        _lockedBackgroundPaths =
+            customLockedBackgroundPaths ?? lockedBackgroundPaths;
 
   static const _prefix = 'reward_unlock_watches_';
 
   final SharedPreferences _storage;
+  final Set<Instrument> _lockedInstruments;
+  final Set<String> _lockedTemplateIds;
+  final Set<String> _lockedBackgroundPaths;
 
-  /// Bonus instruments unlockable permanently after 3 rewarded ad views.
-  static const Set<Instrument> lockedInstruments = {
-    Instrument.saxophone,
-    Instrument.strings,
-    Instrument.chime,
-    Instrument.bells,
-    Instrument.electronicBass,
-  };
+  /// All instruments unlocked by default to match offline App Store metadata.
+  static const Set<Instrument> lockedInstruments = {};
 
-  /// Bonus templates unlockable permanently after 3 rewarded ad views.
-  static const Set<String> lockedTemplateIds = {
-    'tpl_saucer',
-    'tpl_pixel_arcade',
-    'tpl_jazz_cat',
-  };
+  /// All starter templates unlocked by default to match offline App Store metadata.
+  static const Set<String> lockedTemplateIds = {};
 
-  /// Bonus background photos unlockable permanently after 3 rewarded ad views.
-  static const Set<String> lockedBackgroundPaths = {
-    'background/bg_8.png',
-    'background/bg_9.png',
-    'background/bg_10.png',
-    'background/bg_11.png',
-    'background/bg_12.png',
-    'background/bg_13.png',
-    'background/bg_14.png',
-    'background/bg_15.png',
-  };
+  /// All built-in canvas backgrounds unlocked by default.
+  static const Set<String> lockedBackgroundPaths = {};
 
   static String instrumentFeatureKey(Instrument inst) => 'inst_${inst.jsonName}';
   static String templateFeatureKey(String tplId) => 'tpl_$tplId';
@@ -59,17 +51,17 @@ class RewardUnlockService extends ChangeNotifier {
       watchCount(featureKey) >= requiredWatches;
 
   bool isInstrumentLocked(Instrument inst) {
-    if (!lockedInstruments.contains(inst)) return false;
+    if (!_lockedInstruments.contains(inst)) return false;
     return !isFeatureUnlocked(instrumentFeatureKey(inst));
   }
 
   bool isTemplateLocked(String tplId) {
-    if (!lockedTemplateIds.contains(tplId)) return false;
+    if (!_lockedTemplateIds.contains(tplId)) return false;
     return !isFeatureUnlocked(templateFeatureKey(tplId));
   }
 
   bool isBackgroundLocked(String path) {
-    if (!lockedBackgroundPaths.contains(path)) return false;
+    if (!_lockedBackgroundPaths.contains(path)) return false;
     return !isFeatureUnlocked(backgroundFeatureKey(path));
   }
 

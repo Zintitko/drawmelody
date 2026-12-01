@@ -4,8 +4,7 @@ import UIKit
 
 @main
 @objc class AppDelegate: FlutterAppDelegate, FlutterImplicitEngineDelegate {
-  private let geoChannelName = "com.ezpro.drawmusic/geo"
-  private let reviewChannelName = "com.ezpro.drawmusic/review"
+  private let reviewChannelName = "draw.melody/review"
 
   override func application(
     _ application: UIApplication,
@@ -19,38 +18,7 @@ import UIKit
 
     let messenger = engineBridge.applicationRegistrar.messenger()
 
-    // 1. StoreKit storefront geo-routing channel
-    let geoChannel = FlutterMethodChannel(
-      name: geoChannelName,
-      binaryMessenger: messenger
-    )
-    geoChannel.setMethodCallHandler { call, result in
-      guard call.method == "getStorefrontCountryCode" else {
-        result(FlutterMethodNotImplemented)
-        return
-      }
-      Task {
-        var code: String?
-        if #available(iOS 15.0, *) {
-          code = await Storefront.current?.countryCode
-        }
-        if code == nil {
-          code = SKPaymentQueue.default().storefront?.countryCode
-        }
-        if code == nil {
-          if #available(iOS 16.0, *) {
-            code = Locale.current.region?.identifier
-          } else {
-            code = Locale.current.regionCode
-          }
-        }
-        await MainActor.run {
-          result(code?.uppercased())
-        }
-      }
-    }
-
-    // 2. Native Apple StoreKit In-App Review channel (App Store Guidelines 1.1.7 / 5.6.1)
+    // Native Apple StoreKit In-App Review channel (App Store Guidelines 1.1.7 / 5.6.1)
     let reviewChannel = FlutterMethodChannel(
       name: reviewChannelName,
       binaryMessenger: messenger

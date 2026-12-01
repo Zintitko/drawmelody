@@ -108,7 +108,7 @@ class _SettingTabState extends State<SettingTab> {
               onTap: () {
                 launchUrl(
                   Uri.parse(
-                    'https://docs.google.com/document/d/1gBhOi9vlYuUpJBFl5gvLZAzYQ5KQxvnkclaZBttZNvo/edit?tab=t.0',
+                    'https://docs.google.com/document/d/1gBhOi9vlYuUpJBFl5gvLZAzYQ5KQxvnkclaZBttZNvo/preview',
                   ),
                   mode: LaunchMode.externalApplication,
                 );
@@ -120,7 +120,7 @@ class _SettingTabState extends State<SettingTab> {
         const SizedBox(height: 24),
         Center(
           child: Text(
-            l10n.appVersion('1.0.3'),
+            l10n.appVersion('1.0.4'),
             style: const TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w600,

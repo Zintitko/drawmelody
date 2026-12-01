@@ -32,10 +32,10 @@ class AppReviewService {
   );
 
   static final Uri androidStoreUri = Uri.parse(
-    'https://play.google.com/store/apps/details?id=com.ezpro.drawmusic.draw_melody',
+    'https://play.google.com/store/apps/details?id=draw.melody',
   );
 
-  static const _channel = MethodChannel('com.ezpro.drawmusic/review');
+  static const _channel = MethodChannel('draw.melody/review');
   static const _kPositiveActions = 'review_positive_actions';
   static const _kPromptTimestamps = 'review_prompt_timestamps_ms';
 

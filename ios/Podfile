@@ -47,14 +47,6 @@ post_install do |installer|
         if config.build_settings['SWIFT_VERSION'].to_s.start_with?('6')
           config.build_settings['SWIFT_VERSION'] = '5.0'
         end
-        if target.name == 'DivKitBinaryCompatibilityFacade'
-          swift_flags = config.build_settings['OTHER_SWIFT_FLAGS'] || ['$(inherited)']
-          swift_flags = [swift_flags] if swift_flags.is_a?(String)
-          unless swift_flags.include?('AccessLevelOnImport')
-            swift_flags << '-enable-experimental-feature' << 'AccessLevelOnImport'
-          end
-          config.build_settings['OTHER_SWIFT_FLAGS'] = swift_flags
-        end
       end
     end
   end

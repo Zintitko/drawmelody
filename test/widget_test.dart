@@ -104,23 +104,30 @@ void main() {
     }
   });
 
-  test('AdConfig geo-routes RUS/BLR to Yandex primary and RoW to AdMob primary', () {
-    expect(AdConfig.primaryNetworkForCountry('RUS'), AdNetwork.yandex);
-    expect(AdConfig.primaryNetworkForCountry('ru'), AdNetwork.yandex);
-    expect(AdConfig.primaryNetworkForCountry('BLR'), AdNetwork.yandex);
-    expect(AdConfig.primaryNetworkForCountry('BY'), AdNetwork.yandex);
-    expect(AdConfig.secondaryNetworkFor(AdNetwork.yandex), AdNetwork.admob);
-
-    expect(AdConfig.primaryNetworkForCountry('USA'), AdNetwork.admob);
-    expect(AdConfig.primaryNetworkForCountry('DE'), AdNetwork.admob);
-    expect(AdConfig.primaryNetworkForCountry(null), AdNetwork.admob);
-    expect(AdConfig.secondaryNetworkFor(AdNetwork.admob), AdNetwork.yandex);
+  test('AdConfig uses uniform Google AdMob configuration without geo-routing', () {
+    expect(AdConfig.admobAppId, 'ca-app-pub-6687779687898901~2221136824');
+    expect(AdConfig.interstitialCooldown, const Duration(seconds: 90));
+    expect(AdConfig.admobBannerUnitId, isNotEmpty);
+    expect(AdConfig.admobInterstitialUnitId, isNotEmpty);
+    expect(AdConfig.admobRewardedUnitId, isNotEmpty);
   });
 
-  test('RewardUnlockService requires 3 verified watches to permanently unlock', () async {
+  test('All instruments, templates, and backgrounds are unlocked offline by default', () async {
     SharedPreferences.setMockInitialValues({});
     final prefs = await AppPrefs.load();
-    final service = RewardUnlockService(storage: prefs.raw);
+    final defaultService = RewardUnlockService(storage: prefs.raw);
+    for (final inst in Instrument.values) {
+      expect(defaultService.isInstrumentLocked(inst), isFalse);
+    }
+    for (final tpl in BuiltInTemplates.all) {
+      expect(defaultService.isTemplateLocked(tpl.id), isFalse);
+    }
+
+    // Custom lock set still requires 3 verified watches when configured
+    final service = RewardUnlockService(
+      storage: prefs.raw,
+      customLockedInstruments: {Instrument.saxophone},
+    );
     final key = RewardUnlockService.instrumentFeatureKey(Instrument.saxophone);
 
     expect(service.isInstrumentLocked(Instrument.saxophone), isTrue);
