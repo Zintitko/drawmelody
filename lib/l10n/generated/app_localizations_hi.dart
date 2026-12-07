@@ -9,13 +9,13 @@ class AppLocalizationsHi extends AppLocalizations {
   AppLocalizationsHi([String locale = 'hi']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: धुन निर्माता';
+  String get appName => 'Draw Cat Music: म्याऊँ आवाज़';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'रेखा खींचें, मधुर धुन सुनें';
+  String get appTagline => 'बिल्ली बनाएँ, म्याऊँ धुन सुनें';
 
   @override
   String get skip => 'छोड़ें';
@@ -161,7 +161,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Draw Music: धुन निर्माता के साथ रेखा खींचें और धुन सुनें!';
+      'Draw Cat Music के साथ बिल्ली ड्रा करें और प्यारी म्याऊँ धुन बनाएँ!';
 
   @override
   String get privacyPolicy => 'गोपनीयता नीति';
@@ -535,4 +535,19 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get rateApp => 'ऐप को रेट करें';
+
+  @override
+  String get instMeow => 'म्याऊँ';
+
+  @override
+  String get instKitty => 'किटी';
+
+  @override
+  String get instPurrBass => 'पर्र बास';
+
+  @override
+  String get tplMeowCat => 'म्याऊँ बिल्ली';
+
+  @override
+  String get tplPixelKitty => 'पिक्सेल किटी';
 }

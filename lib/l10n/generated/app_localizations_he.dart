@@ -9,13 +9,13 @@ class AppLocalizationsHe extends AppLocalizations {
   AppLocalizationsHe([String locale = 'he']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: יוצר מנגינות';
+  String get appName => 'Draw Cat Music: צלילי מיאו';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'צייר קו, שמע מנגינה';
+  String get appTagline => 'ציירו חתול ושמעו מנגינת מיאו';
 
   @override
   String get skip => 'דלג';
@@ -159,7 +159,8 @@ class AppLocalizationsHe extends AppLocalizations {
   String get shareApp => 'שתף אפליקציה';
 
   @override
-  String get shareAppText => 'צייר קו ושמע מנגינה עם Draw Music: יוצר מנגינות!';
+  String get shareAppText =>
+      'ציירו חתול וצרו מוזיקת מיאו עם Draw Cat Music: צלילי מיאו!';
 
   @override
   String get privacyPolicy => 'מדיניות פרטיות';
@@ -531,4 +532,19 @@ class AppLocalizationsHe extends AppLocalizations {
 
   @override
   String get rateApp => 'דרג את האפליקציה';
+
+  @override
+  String get instMeow => 'מיאו';
+
+  @override
+  String get instKitty => 'חתלתול';
+
+  @override
+  String get instPurrBass => 'בס גרגור';
+
+  @override
+  String get tplMeowCat => 'חתול מיאו';
+
+  @override
+  String get tplPixelKitty => 'חתלתול פיקסל';
 }

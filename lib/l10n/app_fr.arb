@@ -1,8 +1,8 @@
 {
   "@@locale": "fr",
-  "appName": "Draw Music : Créateur de Mélodies",
-  "appShortName": "Draw Music",
-  "appTagline": "Tracez une ligne, écoutez une mélodie",
+  "appName": "Draw Cat Music: Sons Miaou",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Dessine un chat, écoute une mélodie miaou",
   "skip": "Passer",
   "next": "Suivant",
   "getStarted": "Commencer",
@@ -48,7 +48,7 @@
   "apply": "Appliquer",
   "sectionSupport": "Assistance",
   "shareApp": "Partager l'app",
-  "shareAppText": "Tracez une ligne, écoutez une mélodie avec Draw Music : Créateur de Mélodies !",
+  "shareAppText": "Dessine un chat et crée des mélodies miaou avec Draw Cat Music: Sons Miaou !",
   "privacyPolicy": "Politique de confidentialité",
   "appVersion": "VERSION DE L'APP {version}",
   "unlockFeatureTitle": "Débloquer {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Carillon Étoilé",
   "tplJazzCat": "Sax de Minuit",
   "tplPixelHeart": "Cœur Pixel",
-  "rateApp": "Noter l’app"
+  "rateApp": "Noter l’app",
+  "instMeow": "Miaou",
+  "instKitty": "Chaton",
+  "instPurrBass": "Basse Ronron",
+  "tplMeowCat": "Chat Miaou",
+  "tplPixelKitty": "Chaton Pixel"
 }

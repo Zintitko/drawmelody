@@ -1,8 +1,8 @@
 {
   "@@locale": "tr",
-  "appName": "Draw Music: Melodi Yapıcı",
-  "appShortName": "Draw Music",
-  "appTagline": "Çizgi çiz, melodi duy",
+  "appName": "Draw Cat Music: Miyav Sesleri",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Kedi çiz, miyav melodisini dinle",
   "skip": "Atla",
   "next": "İleri",
   "getStarted": "Başla",
@@ -48,7 +48,7 @@
   "apply": "Uygula",
   "sectionSupport": "Destek",
   "shareApp": "Uygulamayı paylaş",
-  "shareAppText": "Draw Music: Melodi Yapıcı ile çizgi çiz, melodi duy!",
+  "shareAppText": "Draw Cat Music: Miyav Sesleri ile kedi çiz ve miyav melodileri yap!",
   "privacyPolicy": "Gizlilik Politikası",
   "appVersion": "UYGULAMA SÜRÜMÜ {version}",
   "unlockFeatureTitle": "{feature} kilidini aç",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Yıldızlı Çanlar",
   "tplJazzCat": "Gece Yarısı Saks",
   "tplPixelHeart": "Piksel Kalp Atışı",
-  "rateApp": "Uygulamayı oyla"
+  "rateApp": "Uygulamayı oyla",
+  "instMeow": "Miyav",
+  "instKitty": "Yavru Kedi",
+  "instPurrBass": "Mırıl Bas",
+  "tplMeowCat": "Miyav Kedi",
+  "tplPixelKitty": "Piksel Kedi"
 }

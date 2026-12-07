@@ -14,6 +14,9 @@ extension L10nContext on BuildContext {
 
 extension InstrumentL10n on Instrument {
   String localizedLabel(AppLocalizations l10n) => switch (this) {
+        Instrument.meow => l10n.instMeow,
+        Instrument.kitty => l10n.instKitty,
+        Instrument.purrBass => l10n.instPurrBass,
         Instrument.softKey => l10n.instSoftKey,
         Instrument.marimba => l10n.instMarimba,
         Instrument.warmSynth => l10n.instWarmSynth,
@@ -70,6 +73,8 @@ extension MusicalScaleL10n on MusicalScale {
 
 extension MelodyTemplateL10n on MelodyTemplate {
   String localizedTitle(AppLocalizations l10n) => switch (id) {
+        'tpl_meow_cat' => l10n.tplMeowCat,
+        'tpl_pixel_kitty' => l10n.tplPixelKitty,
         'tpl_mushroom' => l10n.tplMushroom,
         'tpl_saucer' => l10n.tplSaucer,
         'tpl_sailboat' => l10n.tplSailboat,

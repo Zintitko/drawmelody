@@ -9,13 +9,13 @@ class AppLocalizationsTh extends AppLocalizations {
   AppLocalizationsTh([String locale = 'th']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: สร้างเมโลดี้';
+  String get appName => 'Draw Cat Music: เสียงแมวเหมียว';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'วาดเส้นเดียว ได้ยินเสียงเมโลดี้';
+  String get appTagline => 'วาดรูปแมว ฟังเมโลดี้เสียงเหมียว';
 
   @override
   String get skip => 'ข้าม';
@@ -160,7 +160,7 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'วาดเส้นเดียว ได้ยินเสียงเมโลดี้กับ Draw Music: สร้างเมโลดี้!';
+      'วาดรูปแมวแล้วฟังเพลงเหมียวสุดน่ารักด้วย Draw Cat Music!';
 
   @override
   String get privacyPolicy => 'นโยบายความเป็นส่วนตัว';
@@ -533,4 +533,19 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get rateApp => 'ให้คะแนนแอป';
+
+  @override
+  String get instMeow => 'เหมียว';
+
+  @override
+  String get instKitty => 'ลูกแมว';
+
+  @override
+  String get instPurrBass => 'เบสเพอร์';
+
+  @override
+  String get tplMeowCat => 'แมวเหมียว';
+
+  @override
+  String get tplPixelKitty => 'คิตตี้พิกเซล';
 }

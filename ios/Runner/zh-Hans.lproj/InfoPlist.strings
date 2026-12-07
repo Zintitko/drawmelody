@@ -1,5 +1,5 @@
 /* Localized Info.plist strings (zh-Hans) */
-"CFBundleDisplayName" = "画音乐：旋律创作器";
-"CFBundleName" = "画音乐：旋律创作器";
+"CFBundleDisplayName" = "画猫音乐：喵喵声音旋律创作";
+"CFBundleName" = "画猫音乐：喵喵声音旋律创作";
 "NSPhotoLibraryUsageDescription" = "“画音乐”需要访问您的相册，以便为您选择自定义画布背景。";
 "NSUserTrackingUsageDescription" = "此标识符将用于展示更相关的广告，帮助保持“画音乐”免费使用。";

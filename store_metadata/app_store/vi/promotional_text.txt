@@ -1,1 +1,1 @@
-Biến mọi nét vẽ thành bản nhạc thật! Chọn chế độ nét vẽ hoặc pixel, kết hợp 13 nhạc cụ + trống và xuất WAV, MIDI ngoại tuyến.
+Vẽ mèo và nghe giai điệu meo meo đáng yêu! Sáng tác nhạc với giọng mèo con, 16 nhạc cụ + trống và xuất file WAV hoặc MIDI ngoại tuyến.

@@ -1,8 +1,8 @@
 {
   "@@locale": "ja",
-  "appName": "Draw Music：メロディメーカー",
-  "appShortName": "Draw Music",
-  "appTagline": "線を描けば、メロディが響く",
+  "appName": "猫を描く音楽：にゃー鳴き声メロディ",
+  "appShortName": "猫を描く音楽",
+  "appTagline": "猫を描けば、にゃーとメロディが響く",
   "skip": "スキップ",
   "next": "次へ",
   "getStarted": "はじめる",
@@ -48,7 +48,7 @@
   "apply": "適用",
   "sectionSupport": "サポート",
   "shareApp": "アプリを共有",
-  "shareAppText": "線を描けばメロディが響く！Draw Music：メロディメーカー",
+  "shareAppText": "『猫を描く音楽：にゃー鳴き声メロディ』で猫の絵を描いて可愛いニャー音楽を作ろう！",
   "privacyPolicy": "プライバシーポリシー",
   "appVersion": "アプリバージョン {version}",
   "unlockFeatureTitle": "{feature} をロック解除",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "星空チャイム",
   "tplJazzCat": "真夜中のサックス",
   "tplPixelHeart": "ピクセルビート",
-  "rateApp": "アプリを評価する"
+  "rateApp": "アプリを評価する",
+  "instMeow": "ニャー",
+  "instKitty": "こねこ",
+  "instPurrBass": "ゴロゴロベース",
+  "tplMeowCat": "ニャーキャット",
+  "tplPixelKitty": "ドットこねこ"
 }

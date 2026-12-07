@@ -1,7 +1,7 @@
 Desenhe uma linha, ouça uma melodia! Com o Draw Music: Criar Melodias você transforma qualquer rabisco em música real em segundos.
 
 • DOIS MODOS CRIATIVOS: Desenhe linhas à mão livre ou monte batidas no modo Pixel.
-• 13 INSTRUMENTOS: Teclado, Violão, Baixo, 8-Bit, Marimba, Flauta, Cordas, Saxofone, Synth e Sinos.
+• 16 INSTRUMENTOS: Teclado, Violão, Baixo, 8-Bit, Marimba, Flauta, Cordas, Saxofone, Synth e Sinos.
 • BATIDAS DE FUNDO: Adicione bateria completa, linha de baixo e arpejos em um toque.
 • SEMPRE NO TOM: 11 escalas musicais (Pentatônica, Maior, Menor, Blues e mais) e 12 tons.
 • EXPORTE WAV E MIDI: Salve áudio 44.1 kHz WAV ou notas MIDI (.mid) direto no celular.

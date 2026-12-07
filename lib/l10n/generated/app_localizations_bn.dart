@@ -9,13 +9,13 @@ class AppLocalizationsBn extends AppLocalizations {
   AppLocalizationsBn([String locale = 'bn']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: সুর নির্মাতা';
+  String get appName => 'Draw Cat Music: মিউ সুর';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'রেখা আঁকুন, সুর শুনুন';
+  String get appTagline => 'বিড়াল আঁকুন, মিউ সুর শুনুন';
 
   @override
   String get skip => 'এড়িয়ে যান';
@@ -160,7 +160,7 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Draw Music: সুর নির্মাতা দিয়ে রেখা আঁকুন ও সুর শুনুন!';
+      'Draw Cat Music দিয়ে বিড়াল আঁকুন এবং মজার মিউ মিউজিক তৈরি করুন!';
 
   @override
   String get privacyPolicy => 'গোপনীয়তা নীতি';
@@ -533,4 +533,19 @@ class AppLocalizationsBn extends AppLocalizations {
 
   @override
   String get rateApp => 'অ্যাপ রেট করুন';
+
+  @override
+  String get instMeow => 'মিউ';
+
+  @override
+  String get instKitty => 'ছানা বিড়াল';
+
+  @override
+  String get instPurrBass => 'পার বেস';
+
+  @override
+  String get tplMeowCat => 'মিউ বিড়াল';
+
+  @override
+  String get tplPixelKitty => 'পিক্সেল কিটি';
 }

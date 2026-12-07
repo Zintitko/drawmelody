@@ -9,13 +9,13 @@ class AppLocalizationsFr extends AppLocalizations {
   AppLocalizationsFr([String locale = 'fr']) : super(locale);
 
   @override
-  String get appName => 'Draw Music : Créateur de Mélodies';
+  String get appName => 'Draw Cat Music: Sons Miaou';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Tracez une ligne, écoutez une mélodie';
+  String get appTagline => 'Dessine un chat, écoute une mélodie miaou';
 
   @override
   String get skip => 'Passer';
@@ -163,7 +163,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Tracez une ligne, écoutez une mélodie avec Draw Music : Créateur de Mélodies !';
+      'Dessine un chat et crée des mélodies miaou avec Draw Cat Music: Sons Miaou !';
 
   @override
   String get privacyPolicy => 'Politique de confidentialité';
@@ -539,4 +539,19 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get rateApp => 'Noter l’app';
+
+  @override
+  String get instMeow => 'Miaou';
+
+  @override
+  String get instKitty => 'Chaton';
+
+  @override
+  String get instPurrBass => 'Basse Ronron';
+
+  @override
+  String get tplMeowCat => 'Chat Miaou';
+
+  @override
+  String get tplPixelKitty => 'Chaton Pixel';
 }

@@ -1,8 +1,8 @@
 {
   "@@locale": "en",
-  "appName": "Draw Music: Melody Maker",
-  "appShortName": "Draw Music",
-  "appTagline": "Draw a line, hear a melody",
+  "appName": "Draw Cat Music: Meow Sounds",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Draw a cat, hear a meow melody",
   "skip": "Skip",
   "next": "Next",
   "getStarted": "Get Started",
@@ -62,7 +62,7 @@
   "apply": "Apply",
   "sectionSupport": "Support",
   "shareApp": "Share app",
-  "shareAppText": "Draw a line, hear a melody with Draw Music: Melody Maker!",
+  "shareAppText": "Draw a cat, hear a meow melody with Draw Cat Music: Meow Sounds!",
   "privacyPolicy": "Privacy Policy",
   "appVersion": "APP VERSION {version}",
   "@appVersion": {
@@ -274,5 +274,10 @@
   "tplStarryChimes": "Starry Chimes",
   "tplJazzCat": "Midnight Sax",
   "tplPixelHeart": "Pixel Heartbeat",
-  "rateApp": "Rate App"
+  "rateApp": "Rate App",
+  "instMeow": "Meow",
+  "instKitty": "Kitty",
+  "instPurrBass": "Purr Bass",
+  "tplMeowCat": "Meow Cat",
+  "tplPixelKitty": "Pixel Kitty"
 }

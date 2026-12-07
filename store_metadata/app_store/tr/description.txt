@@ -1,7 +1,7 @@
-Çizgi çiz, melodi duy! Draw Music: Melodi Yapıcı ile müzik teorisi bilmeden saniyeler içinde kendi melodilerini ve ritimlerini oluştur.
+Çizgi çiz, melodi duy! Draw Cat Music: Miyav Sesleri ile müzik teorisi bilmeden saniyeler içinde kendi melodilerini ve ritimlerini oluştur.
 
 • İKİ YARATICI MOD: Serbest çizgi modu veya eğlenceli piksel ızgarası.
-• 13 ENSTRÜMAN: Yumuşak Piyano, Gitar, Bas, 8-Bit, Marimba, Flüt, Yaylılar, Saksafon, Synth ve Çanlar.
+• 16 ENSTRÜMAN: Yumuşak Piyano, Gitar, Bas, 8-Bit, Marimba, Flüt, Yaylılar, Saksafon, Synth ve Çanlar.
 • ARKA PLAN RİTİMLERİ: Tek dokunuşla davul seti, bas hattı ve arpej ekle.
 • 11 MÜZİK GAMI VE 12 TON: Her çizgi kulağa her zaman uyumlu gelir.
 • WAV VE MIDI DIŞA AKTARIM: Cihazında çevrimdışı yüksek kaliteli ses ve MIDI kaydet.

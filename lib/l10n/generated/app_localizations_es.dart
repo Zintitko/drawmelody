@@ -9,13 +9,13 @@ class AppLocalizationsEs extends AppLocalizations {
   AppLocalizationsEs([String locale = 'es']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Creador de Melodías';
+  String get appName => 'Draw Cat Music: Sonidos Miau';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Dibuja una línea, escucha una melodía';
+  String get appTagline => 'Dibuja un gato y escucha música miau';
 
   @override
   String get skip => 'Omitir';
@@ -161,7 +161,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      '¡Dibuja una línea y escucha una melodía con Draw Music: Creador de Melodías!';
+      '¡Dibuja un gato y escucha música miau con Draw Cat Music: Sonidos Miau!';
 
   @override
   String get privacyPolicy => 'Política de privacidad';
@@ -537,6 +537,21 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get rateApp => 'Valorar app';
+
+  @override
+  String get instMeow => 'Miau';
+
+  @override
+  String get instKitty => 'Gatito';
+
+  @override
+  String get instPurrBass => 'Bajo Ronroneo';
+
+  @override
+  String get tplMeowCat => 'Gato Miau';
+
+  @override
+  String get tplPixelKitty => 'Gatito Píxel';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).
@@ -544,13 +559,13 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
   AppLocalizationsEs419() : super('es_419');
 
   @override
-  String get appName => 'Draw Music: Creador de Melodías';
+  String get appName => 'Draw Cat Music: Sonidos Miau';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Dibuja una línea, escucha una melodía';
+  String get appTagline => 'Dibuja un gato y oye una melodía miau';
 
   @override
   String get skip => 'Omitir';
@@ -696,7 +711,7 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get shareAppText =>
-      '¡Dibuja una línea y escucha una melodía con Draw Music: Creador de Melodías!';
+      '¡Dibuja un gato y crea melodías miau con Draw Cat Music: Sonidos Miau!';
 
   @override
   String get privacyPolicy => 'Política de privacidad';
@@ -1072,4 +1087,19 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get rateApp => 'Calificar app';
+
+  @override
+  String get instMeow => 'Miau';
+
+  @override
+  String get instKitty => 'Gatito';
+
+  @override
+  String get instPurrBass => 'Bajo Ronroneo';
+
+  @override
+  String get tplMeowCat => 'Gato Miau';
+
+  @override
+  String get tplPixelKitty => 'Gatito Píxel';
 }

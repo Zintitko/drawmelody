@@ -9,13 +9,13 @@ class AppLocalizationsFa extends AppLocalizations {
   AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: سازنده ملودی';
+  String get appName => 'Draw Cat Music: صدای میو گربه';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'خط بکش، ملودی بشنو';
+  String get appTagline => 'گربه بکشید و ملودی میو بشنوید';
 
   @override
   String get skip => 'رد کردن';
@@ -160,7 +160,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get shareApp => 'اشتراک‌گذاری برنامه';
 
   @override
-  String get shareAppText => 'با Draw Music: سازنده ملودی خط بکش و ملودی بشنو!';
+  String get shareAppText =>
+      'با Draw Cat Music: صدای میو گربه نقاشی بکشید و آهنگ میو بسازید!';
 
   @override
   String get privacyPolicy => 'حریم خصوصی';
@@ -533,4 +534,19 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get rateApp => 'امتیاز به برنامه';
+
+  @override
+  String get instMeow => 'میو';
+
+  @override
+  String get instKitty => 'بچه‌گربه';
+
+  @override
+  String get instPurrBass => 'باس خرخر';
+
+  @override
+  String get tplMeowCat => 'گربه میو';
+
+  @override
+  String get tplPixelKitty => 'پیشی پیکسلی';
 }

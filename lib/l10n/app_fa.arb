@@ -1,8 +1,8 @@
 {
   "@@locale": "fa",
-  "appName": "Draw Music: سازنده ملودی",
-  "appShortName": "Draw Music",
-  "appTagline": "خط بکش، ملودی بشنو",
+  "appName": "Draw Cat Music: صدای میو گربه",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "گربه بکشید و ملودی میو بشنوید",
   "skip": "رد کردن",
   "next": "بعدی",
   "getStarted": "شروع کنید",
@@ -48,7 +48,7 @@
   "apply": "اعمال",
   "sectionSupport": "پشتیبانی",
   "shareApp": "اشتراک‌گذاری برنامه",
-  "shareAppText": "با Draw Music: سازنده ملودی خط بکش و ملودی بشنو!",
+  "shareAppText": "با Draw Cat Music: صدای میو گربه نقاشی بکشید و آهنگ میو بسازید!",
   "privacyPolicy": "حریم خصوصی",
   "appVersion": "نسخه برنامه {version}",
   "unlockFeatureTitle": "باز کردن {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "زنگ‌های ستاره‌ای",
   "tplJazzCat": "ساکس نیمه‌شب",
   "tplPixelHeart": "تپش پیکسل",
-  "rateApp": "امتیاز به برنامه"
+  "rateApp": "امتیاز به برنامه",
+  "instMeow": "میو",
+  "instKitty": "بچه‌گربه",
+  "instPurrBass": "باس خرخر",
+  "tplMeowCat": "گربه میو",
+  "tplPixelKitty": "پیشی پیکسلی"
 }

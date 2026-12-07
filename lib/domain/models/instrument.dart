@@ -1,6 +1,9 @@
 import 'dart:ui';
 
 enum Wave {
+  meow,
+  kitty,
+  purrBass,
   keys,
   pluck,
   bells,
@@ -16,10 +19,46 @@ enum Wave {
 }
 
 enum Instrument {
+  meow(
+    jsonName: 'MEOW',
+    label: 'Meow',
+    colorValue: 0xFFFF964F,
+    wave: Wave.meow,
+    cutoffHz: 4600.0,
+    gain: 1.22,
+    attack: 0.012,
+    decay: 1.45,
+    iconAsset: 'assets/images/instruments/img_dm_inst_meow.png',
+    midiProgram: 85,
+  ),
+  kitty(
+    jsonName: 'KITTY',
+    label: 'Kitty',
+    colorValue: 0xFFFF7EB6,
+    wave: Wave.kitty,
+    cutoffHz: 5200.0,
+    gain: 1.18,
+    attack: 0.008,
+    decay: 1.15,
+    iconAsset: 'assets/images/instruments/img_dm_inst_kitty.png',
+    midiProgram: 54,
+  ),
+  purrBass(
+    jsonName: 'PURR_BASS',
+    label: 'Purr Bass',
+    colorValue: 0xFF7C6CF6,
+    wave: Wave.purrBass,
+    cutoffHz: 1550.0,
+    gain: 1.18,
+    attack: 0.014,
+    decay: 1.35,
+    iconAsset: 'assets/images/instruments/img_dm_inst_purr.png',
+    midiProgram: 39,
+  ),
   softKey(
     jsonName: 'SOFT_KEY',
     label: 'Soft Key',
-    colorValue: 0xFFBE99FE, // -4285954
+    colorValue: 0xFFBE99FE,
     wave: Wave.keys,
     cutoffHz: 4800.0,
     gain: 1.15,
@@ -31,7 +70,7 @@ enum Instrument {
   marimba(
     jsonName: 'MARIMBA',
     label: 'Marimba',
-    colorValue: 0xFFD356E6, // -2926810
+    colorValue: 0xFFD356E6,
     wave: Wave.marimba,
     cutoffHz: 2800.0,
     gain: 1.3,
@@ -43,7 +82,7 @@ enum Instrument {
   warmSynth(
     jsonName: 'WARM_SYNTH',
     label: 'Warm Synth',
-    colorValue: 0xFFEB9C0A, // -1336310
+    colorValue: 0xFFEB9C0A,
     wave: Wave.detunedTri,
     cutoffHz: 1600.0,
     gain: 1.25,
@@ -55,7 +94,7 @@ enum Instrument {
   bells(
     jsonName: 'BELLS',
     label: 'Bells',
-    colorValue: 0xFF84C199, // -8077335
+    colorValue: 0xFF84C199,
     wave: Wave.bells,
     cutoffHz: 5200.0,
     gain: 0.95,
@@ -67,7 +106,7 @@ enum Instrument {
   pluck(
     jsonName: 'PLUCK',
     label: 'Pluck',
-    colorValue: 0xFF39A0F4, // -13001356
+    colorValue: 0xFF39A0F4,
     wave: Wave.pluck,
     cutoffHz: 3000.0,
     gain: 1.15,
@@ -79,7 +118,7 @@ enum Instrument {
   flute(
     jsonName: 'FLUTE',
     label: 'Flute',
-    colorValue: 0xFF3F5B96, // -12624186
+    colorValue: 0xFF3F5B96,
     wave: Wave.flute,
     cutoffHz: 3000.0,
     gain: 1.25,
@@ -91,7 +130,7 @@ enum Instrument {
   strings(
     jsonName: 'STRINGS',
     label: 'Strings',
-    colorValue: 0xFFFE99E4, // -91676
+    colorValue: 0xFFFE99E4,
     wave: Wave.detunedTri,
     cutoffHz: 2600.0,
     gain: 1.3,
@@ -103,7 +142,7 @@ enum Instrument {
   chime(
     jsonName: 'CHIME',
     label: 'Chime',
-    colorValue: 0xFF89C233, // -7749037
+    colorValue: 0xFF89C233,
     wave: Wave.chime,
     cutoffHz: 5500.0,
     gain: 0.85,
@@ -115,7 +154,7 @@ enum Instrument {
   bass(
     jsonName: 'BASS',
     label: 'Bass',
-    colorValue: 0xFF5DE092, // -10625390
+    colorValue: 0xFF5DE092,
     wave: Wave.bass,
     cutoffHz: 1400.0,
     gain: 1.1,
@@ -127,7 +166,7 @@ enum Instrument {
   eightBit(
     jsonName: 'EIGHT_BIT',
     label: '8-Bit',
-    colorValue: 0xFFF2D156, // -863882
+    colorValue: 0xFFF2D156,
     wave: Wave.square,
     cutoffHz: 950.0,
     gain: 0.5,
@@ -139,7 +178,7 @@ enum Instrument {
   electronicBass(
     jsonName: 'ELECTRONIC_BASS',
     label: 'Synth Bass',
-    colorValue: 0xFF158FC8, // -15364216
+    colorValue: 0xFF158FC8,
     wave: Wave.subBass,
     cutoffHz: 1250.0,
     gain: 1.2,
@@ -151,7 +190,7 @@ enum Instrument {
   guitar(
     jsonName: 'GUITAR',
     label: 'Guitar',
-    colorValue: 0xFF8386F4, // -8157452
+    colorValue: 0xFF8386F4,
     wave: Wave.guitar,
     cutoffHz: 3300.0,
     gain: 1.25,
@@ -163,7 +202,7 @@ enum Instrument {
   saxophone(
     jsonName: 'SAXOPHONE',
     label: 'Saxophone',
-    colorValue: 0xFFFF8F91, // -28783
+    colorValue: 0xFFFF8F91,
     wave: Wave.reed,
     cutoffHz: 3100.0,
     gain: 1.15,
@@ -199,16 +238,20 @@ enum Instrument {
 
   Color get color => Color(colorValue);
 
-  /// Display order in the Draw screen instrument strip (matches InstrumentChips.ORDER).
+  /// Display order in the Draw screen & New Melody instrument pickers
+  /// (Cat voices featured first for instant Meow playback).
   static const List<Instrument> chipOrder = [
-    Instrument.guitar,
-    Instrument.bass,
-    Instrument.eightBit,
-    Instrument.saxophone,
-    Instrument.strings,
+    Instrument.meow,
+    Instrument.kitty,
+    Instrument.purrBass,
     Instrument.softKey,
-    Instrument.warmSynth,
+    Instrument.eightBit,
+    Instrument.guitar,
     Instrument.marimba,
+    Instrument.saxophone,
+    Instrument.bass,
+    Instrument.strings,
+    Instrument.warmSynth,
     Instrument.pluck,
     Instrument.chime,
     Instrument.flute,
@@ -217,10 +260,10 @@ enum Instrument {
   ];
 
   static Instrument parse(String? name) {
-    if (name == null) return Instrument.softKey;
+    if (name == null) return Instrument.meow;
     for (final inst in Instrument.values) {
       if (inst.jsonName == name || inst.name == name) return inst;
     }
-    return Instrument.softKey;
+    return Instrument.meow;
   }
 }

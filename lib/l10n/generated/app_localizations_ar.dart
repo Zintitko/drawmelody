@@ -9,13 +9,13 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appName => 'ارسم الموسيقى: صانع الألحان';
+  String get appName => 'ارسم قطة: موسيقى وأصوات مواء';
 
   @override
-  String get appShortName => 'ارسم الموسيقى';
+  String get appShortName => 'موسيقى القطط';
 
   @override
-  String get appTagline => 'ارسم خطاً، واسمع لحناً';
+  String get appTagline => 'ارسم قطة واسمع لحن المواء فوراً';
 
   @override
   String get skip => 'تخطي';
@@ -161,7 +161,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'ارسم خطاً واسمع لحناً مع تطبيق ارسم الموسيقى: صانع الألحان!';
+      'ارسم قطة واسمع لحن المواء مع تطبيق ارسم قطة: موسيقى وأصوات مواء!';
 
   @override
   String get privacyPolicy => 'سياسة الخصوصية';
@@ -534,4 +534,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get rateApp => 'تقييم التطبيق';
+
+  @override
+  String get instMeow => 'مواء';
+
+  @override
+  String get instKitty => 'قطة صغيرة';
+
+  @override
+  String get instPurrBass => 'باس الخرخرة';
+
+  @override
+  String get tplMeowCat => 'قطة المواء';
+
+  @override
+  String get tplPixelKitty => 'قطة بكسل';
 }

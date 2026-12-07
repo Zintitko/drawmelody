@@ -9,13 +9,13 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Melodi Yapıcı';
+  String get appName => 'Draw Cat Music: Miyav Sesleri';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Çizgi çiz, melodi duy';
+  String get appTagline => 'Kedi çiz, miyav melodisini dinle';
 
   @override
   String get skip => 'Atla';
@@ -160,7 +160,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Draw Music: Melodi Yapıcı ile çizgi çiz, melodi duy!';
+      'Draw Cat Music: Miyav Sesleri ile kedi çiz ve miyav melodileri yap!';
 
   @override
   String get privacyPolicy => 'Gizlilik Politikası';
@@ -535,4 +535,19 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get rateApp => 'Uygulamayı oyla';
+
+  @override
+  String get instMeow => 'Miyav';
+
+  @override
+  String get instKitty => 'Yavru Kedi';
+
+  @override
+  String get instPurrBass => 'Mırıl Bas';
+
+  @override
+  String get tplMeowCat => 'Miyav Kedi';
+
+  @override
+  String get tplPixelKitty => 'Piksel Kedi';
 }

@@ -1,8 +1,8 @@
 {
   "@@locale": "ru",
-  "appName": "Draw Music: Создатель Мелодий",
-  "appShortName": "Draw Music",
-  "appTagline": "Нарисуй линию — услышь мелодию",
+  "appName": "Рисуй Кота: Мяу Музыка и Звуки",
+  "appShortName": "Мяу Музыка",
+  "appTagline": "Нарисуй кота — услышь мяу-мелодию",
   "skip": "Пропустить",
   "next": "Далее",
   "getStarted": "Начать",
@@ -48,7 +48,7 @@
   "apply": "Применить",
   "sectionSupport": "Поддержка",
   "shareApp": "Поделиться приложением",
-  "shareAppText": "Нарисуй линию — услышь мелодию в Draw Music: Создатель Мелодий!",
+  "shareAppText": "Рисуй котиков и создавай мяу-мелодии в приложении «Рисуй Кота: Мяу Музыка и Звуки»!",
   "privacyPolicy": "Политика конфиденциальности",
   "appVersion": "ВЕРСИЯ ПРИЛОЖЕНИЯ {version}",
   "unlockFeatureTitle": "Открыть «{feature}»",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Звёздный звон",
   "tplJazzCat": "Полуночный сакс",
   "tplPixelHeart": "Пиксельный пульс",
-  "rateApp": "Оценить приложение"
+  "rateApp": "Оценить приложение",
+  "instMeow": "Мяу",
+  "instKitty": "Котёнок",
+  "instPurrBass": "Мур-бас",
+  "tplMeowCat": "Мяу-кот",
+  "tplPixelKitty": "Пиксель-котик"
 }

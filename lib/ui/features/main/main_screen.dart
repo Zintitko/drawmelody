@@ -75,7 +75,7 @@ class _MainScreenState extends State<MainScreen> {
 
   Future<void> _openNewDrawSheet({required bool initialPixelMode}) async {
     bool pixelMode = initialPixelMode;
-    Instrument selected = Instrument.softKey;
+    Instrument selected = Instrument.meow;
 
     final result = await showModalBottomSheet<Project>(
       context: context,

@@ -1,8 +1,8 @@
 {
   "@@locale": "pl",
-  "appName": "Draw Music: Twórca Melodii",
-  "appShortName": "Draw Music",
-  "appTagline": "Narysuj linię, usłysz melodię",
+  "appName": "Draw Cat Music: Dźwięki Miau",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Narysuj kota, usłysz melodię miau",
   "skip": "Pomiń",
   "next": "Dalej",
   "getStarted": "Zaczynamy",
@@ -48,7 +48,7 @@
   "apply": "Zastosuj",
   "sectionSupport": "Wsparcie",
   "shareApp": "Udostępnij aplikację",
-  "shareAppText": "Narysuj linię i usłysz melodię w Draw Music: Twórca Melodii!",
+  "shareAppText": "Narysuj kota i twórz melodie miau z aplikacją Draw Cat Music: Dźwięki Miau!",
   "privacyPolicy": "Polityka prywatności",
   "appVersion": "WERSJA APLIKACJI {version}",
   "unlockFeatureTitle": "Odblokuj: {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Gwiezdne Dzwonki",
   "tplJazzCat": "Nocny Saksofon",
   "tplPixelHeart": "Pikselowe Serce",
-  "rateApp": "Oceń aplikację"
+  "rateApp": "Oceń aplikację",
+  "instMeow": "Miau",
+  "instKitty": "Kotek",
+  "instPurrBass": "Mruczący Bas",
+  "tplMeowCat": "Kot Miau",
+  "tplPixelKitty": "Pikselowy Kotek"
 }

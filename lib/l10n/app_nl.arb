@@ -1,8 +1,8 @@
 {
   "@@locale": "nl",
-  "appName": "Draw Music: Melodiemaker",
-  "appShortName": "Draw Music",
-  "appTagline": "Teken een lijn, hoor een melodie",
+  "appName": "Draw Cat Music: Miauw Geluiden",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Teken een kat, hoor een miauw-melodie",
   "skip": "Overslaan",
   "next": "Volgende",
   "getStarted": "Aan de slag",
@@ -48,7 +48,7 @@
   "apply": "Toepassen",
   "sectionSupport": "Ondersteuning",
   "shareApp": "App delen",
-  "shareAppText": "Teken een lijn en hoor een melodie met Draw Music: Melodiemaker!",
+  "shareAppText": "Teken een kat en maak schattige miauw-muziek met Draw Cat Music: Miauw Geluiden!",
   "privacyPolicy": "Privacybeleid",
   "appVersion": "APP-VERSIE {version}",
   "unlockFeatureTitle": "{feature} ontgrendelen",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Sterrenklokken",
   "tplJazzCat": "Middernacht-sax",
   "tplPixelHeart": "Pixelhartslag",
-  "rateApp": "App beoordelen"
+  "rateApp": "App beoordelen",
+  "instMeow": "Miauw",
+  "instKitty": "Kitten",
+  "instPurrBass": "Spin-Bas",
+  "tplMeowCat": "Miauw Kat",
+  "tplPixelKitty": "Pixel Kitten"
 }

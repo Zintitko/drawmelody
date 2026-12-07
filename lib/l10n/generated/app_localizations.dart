@@ -149,19 +149,19 @@ abstract class AppLocalizations {
   /// No description provided for @appName.
   ///
   /// In en, this message translates to:
-  /// **'Draw Music: Melody Maker'**
+  /// **'Draw Cat Music: Meow Sounds'**
   String get appName;
 
   /// No description provided for @appShortName.
   ///
   /// In en, this message translates to:
-  /// **'Draw Music'**
+  /// **'Draw Cat Music'**
   String get appShortName;
 
   /// No description provided for @appTagline.
   ///
   /// In en, this message translates to:
-  /// **'Draw a line, hear a melody'**
+  /// **'Draw a cat, hear a meow melody'**
   String get appTagline;
 
   /// No description provided for @skip.
@@ -437,7 +437,7 @@ abstract class AppLocalizations {
   /// No description provided for @shareAppText.
   ///
   /// In en, this message translates to:
-  /// **'Draw a line, hear a melody with Draw Music: Melody Maker!'**
+  /// **'Draw a cat, hear a meow melody with Draw Cat Music: Meow Sounds!'**
   String get shareAppText;
 
   /// No description provided for @privacyPolicy.
@@ -1117,6 +1117,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Rate App'**
   String get rateApp;
+
+  /// No description provided for @instMeow.
+  ///
+  /// In en, this message translates to:
+  /// **'Meow'**
+  String get instMeow;
+
+  /// No description provided for @instKitty.
+  ///
+  /// In en, this message translates to:
+  /// **'Kitty'**
+  String get instKitty;
+
+  /// No description provided for @instPurrBass.
+  ///
+  /// In en, this message translates to:
+  /// **'Purr Bass'**
+  String get instPurrBass;
+
+  /// No description provided for @tplMeowCat.
+  ///
+  /// In en, this message translates to:
+  /// **'Meow Cat'**
+  String get tplMeowCat;
+
+  /// No description provided for @tplPixelKitty.
+  ///
+  /// In en, this message translates to:
+  /// **'Pixel Kitty'**
+  String get tplPixelKitty;
 }
 
 class _AppLocalizationsDelegate

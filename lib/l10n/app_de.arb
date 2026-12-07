@@ -1,8 +1,8 @@
 {
   "@@locale": "de",
-  "appName": "Draw Music: Melodien zeichnen",
-  "appShortName": "Draw Music",
-  "appTagline": "Zeichne eine Linie, höre eine Melodie",
+  "appName": "Draw Cat Music: Miau Töne",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Mal eine Katze, hör eine Miau-Melodie",
   "skip": "Überspringen",
   "next": "Weiter",
   "getStarted": "Los geht's",
@@ -48,7 +48,7 @@
   "apply": "Übernehmen",
   "sectionSupport": "Support",
   "shareApp": "App teilen",
-  "shareAppText": "Zeichne eine Linie, höre eine Melodie mit Draw Music: Melodien zeichnen!",
+  "shareAppText": "Male eine Katze und komponiere süße Miau-Melodien mit Draw Cat Music: Miau Töne!",
   "privacyPolicy": "Datenschutz",
   "appVersion": "APP-VERSION {version}",
   "unlockFeatureTitle": "{feature} freischalten",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Sternenglocken",
   "tplJazzCat": "Mitternachts-Sax",
   "tplPixelHeart": "Pixel-Herzschlag",
-  "rateApp": "App bewerten"
+  "rateApp": "App bewerten",
+  "instMeow": "Miau",
+  "instKitty": "Kätzchen",
+  "instPurrBass": "Schnurr-Bass",
+  "tplMeowCat": "Miau-Katze",
+  "tplPixelKitty": "Pixel-Kätzchen"
 }

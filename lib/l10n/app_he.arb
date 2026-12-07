@@ -1,8 +1,8 @@
 {
   "@@locale": "he",
-  "appName": "Draw Music: יוצר מנגינות",
-  "appShortName": "Draw Music",
-  "appTagline": "צייר קו, שמע מנגינה",
+  "appName": "Draw Cat Music: צלילי מיאו",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "ציירו חתול ושמעו מנגינת מיאו",
   "skip": "דלג",
   "next": "הבא",
   "getStarted": "בוא נתחיל",
@@ -48,7 +48,7 @@
   "apply": "החל",
   "sectionSupport": "תמיכה",
   "shareApp": "שתף אפליקציה",
-  "shareAppText": "צייר קו ושמע מנגינה עם Draw Music: יוצר מנגינות!",
+  "shareAppText": "ציירו חתול וצרו מוזיקת מיאו עם Draw Cat Music: צלילי מיאו!",
   "privacyPolicy": "מדיניות פרטיות",
   "appVersion": "גרסת אפליקציה {version}",
   "unlockFeatureTitle": "פתח את {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "פעמוני כוכבים",
   "tplJazzCat": "סקס חצות",
   "tplPixelHeart": "פעימת פיקסל",
-  "rateApp": "דרג את האפליקציה"
+  "rateApp": "דרג את האפליקציה",
+  "instMeow": "מיאו",
+  "instKitty": "חתלתול",
+  "instPurrBass": "בס גרגור",
+  "tplMeowCat": "חתול מיאו",
+  "tplPixelKitty": "חתלתול פיקסל"
 }

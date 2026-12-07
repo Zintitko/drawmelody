@@ -112,7 +112,7 @@ class Project {
     this.scale = MusicalScale.pentatonic,
     this.beats = const Beats(),
     this.showFilledCells = false,
-    this.selectedInstrument = Instrument.softKey,
+    this.selectedInstrument = Instrument.meow,
     this.selectedTool = Tool.brush,
     this.selectedBrush = BrushType.pen,
     this.selectedBrushSize = BrushSize.medium,

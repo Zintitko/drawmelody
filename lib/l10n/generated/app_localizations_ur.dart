@@ -9,13 +9,13 @@ class AppLocalizationsUr extends AppLocalizations {
   AppLocalizationsUr([String locale = 'ur']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: میلوڈی میکر';
+  String get appName => 'Draw Cat Music: میاؤں آوازیں';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'لکیر کھینچیں، دُھن سنیں';
+  String get appTagline => 'بلی بنائیں اور میاؤں دھن سنیں';
 
   @override
   String get skip => 'چھوڑیں';
@@ -160,7 +160,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Draw Music: میلوڈی میکر کے ساتھ لکیر کھینچیں اور دُھن سنیں!';
+      'Draw Cat Music کے ساتھ بلی ڈرا کریں اور میاؤں موسیقی بنائیں!';
 
   @override
   String get privacyPolicy => 'رازداری کی پالیسی';
@@ -534,4 +534,19 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get rateApp => 'ایپ کی درجہ بندی کریں';
+
+  @override
+  String get instMeow => 'میاؤں';
+
+  @override
+  String get instKitty => 'ننھی بلی';
+
+  @override
+  String get instPurrBass => 'پر باس';
+
+  @override
+  String get tplMeowCat => 'میاؤں بلی';
+
+  @override
+  String get tplPixelKitty => 'پکسل بلی';
 }

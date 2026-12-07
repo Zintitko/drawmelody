@@ -1,8 +1,8 @@
 {
   "@@locale": "ur",
-  "appName": "Draw Music: میلوڈی میکر",
-  "appShortName": "Draw Music",
-  "appTagline": "لکیر کھینچیں، دُھن سنیں",
+  "appName": "Draw Cat Music: میاؤں آوازیں",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "بلی بنائیں اور میاؤں دھن سنیں",
   "skip": "چھوڑیں",
   "next": "اگلا",
   "getStarted": "شروع کریں",
@@ -48,7 +48,7 @@
   "apply": "لاگو کریں",
   "sectionSupport": "مدد",
   "shareApp": "ایپ شیئر کریں",
-  "shareAppText": "Draw Music: میلوڈی میکر کے ساتھ لکیر کھینچیں اور دُھن سنیں!",
+  "shareAppText": "Draw Cat Music کے ساتھ بلی ڈرا کریں اور میاؤں موسیقی بنائیں!",
   "privacyPolicy": "رازداری کی پالیسی",
   "appVersion": "ایپ ورژن {version}",
   "unlockFeatureTitle": "{feature} ان لاک کریں",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "ستاروں کی گھنٹیاں",
   "tplJazzCat": "آدھی رات کا سیکس",
   "tplPixelHeart": "پکسل دھڑکن",
-  "rateApp": "ایپ کی درجہ بندی کریں"
+  "rateApp": "ایپ کی درجہ بندی کریں",
+  "instMeow": "میاؤں",
+  "instKitty": "ننھی بلی",
+  "instPurrBass": "پر باس",
+  "tplMeowCat": "میاؤں بلی",
+  "tplPixelKitty": "پکسل بلی"
 }

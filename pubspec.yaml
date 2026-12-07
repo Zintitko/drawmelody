@@ -1,7 +1,7 @@
 name: draw_melody
-description: "Draw Music: Melody Maker — Draw a line, hear a melody."
+description: "Draw Cat Music: Meow Sounds — Draw a cat, hear a meow melody."
 publish_to: 'none'
-version: 1.0.4+4
+version: 1.0.5+5
 
 environment:
   sdk: ^3.11.0

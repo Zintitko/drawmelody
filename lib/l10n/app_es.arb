@@ -1,8 +1,8 @@
 {
   "@@locale": "es",
-  "appName": "Draw Music: Creador de Melodías",
-  "appShortName": "Draw Music",
-  "appTagline": "Dibuja una línea, escucha una melodía",
+  "appName": "Draw Cat Music: Sonidos Miau",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Dibuja un gato y escucha música miau",
   "skip": "Omitir",
   "next": "Siguiente",
   "getStarted": "Empezar",
@@ -48,7 +48,7 @@
   "apply": "Aplicar",
   "sectionSupport": "Soporte",
   "shareApp": "Compartir app",
-  "shareAppText": "¡Dibuja una línea y escucha una melodía con Draw Music: Creador de Melodías!",
+  "shareAppText": "¡Dibuja un gato y escucha música miau con Draw Cat Music: Sonidos Miau!",
   "privacyPolicy": "Política de privacidad",
   "appVersion": "VERSIÓN DE LA APP {version}",
   "unlockFeatureTitle": "Desbloquear {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Campanas Estelares",
   "tplJazzCat": "Sax de Medianoche",
   "tplPixelHeart": "Latido Píxel",
-  "rateApp": "Valorar app"
+  "rateApp": "Valorar app",
+  "instMeow": "Miau",
+  "instKitty": "Gatito",
+  "instPurrBass": "Bajo Ronroneo",
+  "tplMeowCat": "Gato Miau",
+  "tplPixelKitty": "Gatito Píxel"
 }

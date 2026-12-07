@@ -9,13 +9,13 @@ class AppLocalizationsMs extends AppLocalizations {
   AppLocalizationsMs([String locale = 'ms']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Pencipta Melodi';
+  String get appName => 'Draw Cat Music: Bunyi Miaw';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Lukis garis, dengar melodi';
+  String get appTagline => 'Lukis kucing, dengar melodi miaw';
 
   @override
   String get skip => 'Langkau';
@@ -161,7 +161,7 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Lukis garis, dengar melodi dengan Draw Music: Pencipta Melodi!';
+      'Lukis kucing dan cipta lagu miaw comel dengan Draw Cat Music: Bunyi Miaw!';
 
   @override
   String get privacyPolicy => 'Dasar Privasi';
@@ -535,4 +535,19 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get rateApp => 'Nilai aplikasi';
+
+  @override
+  String get instMeow => 'Miaw';
+
+  @override
+  String get instKitty => 'Anak Kucing';
+
+  @override
+  String get instPurrBass => 'Bes Dengkur';
+
+  @override
+  String get tplMeowCat => 'Kucing Miaw';
+
+  @override
+  String get tplPixelKitty => 'Kucing Piksel';
 }

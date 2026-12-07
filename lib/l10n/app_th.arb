@@ -1,8 +1,8 @@
 {
   "@@locale": "th",
-  "appName": "Draw Music: สร้างเมโลดี้",
-  "appShortName": "Draw Music",
-  "appTagline": "วาดเส้นเดียว ได้ยินเสียงเมโลดี้",
+  "appName": "Draw Cat Music: เสียงแมวเหมียว",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "วาดรูปแมว ฟังเมโลดี้เสียงเหมียว",
   "skip": "ข้าม",
   "next": "ถัดไป",
   "getStarted": "เริ่มต้นเลย",
@@ -48,7 +48,7 @@
   "apply": "ใช้งาน",
   "sectionSupport": "ช่วยเหลือ",
   "shareApp": "แชร์แอป",
-  "shareAppText": "วาดเส้นเดียว ได้ยินเสียงเมโลดี้กับ Draw Music: สร้างเมโลดี้!",
+  "shareAppText": "วาดรูปแมวแล้วฟังเพลงเหมียวสุดน่ารักด้วย Draw Cat Music!",
   "privacyPolicy": "นโยบายความเป็นส่วนตัว",
   "appVersion": "เวอร์ชันแอป {version}",
   "unlockFeatureTitle": "ปลดล็อก {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "ระฆังดวงดาว",
   "tplJazzCat": "แซกเที่ยงคืน",
   "tplPixelHeart": "จังหวะหัวใจพิกเซล",
-  "rateApp": "ให้คะแนนแอป"
+  "rateApp": "ให้คะแนนแอป",
+  "instMeow": "เหมียว",
+  "instKitty": "ลูกแมว",
+  "instPurrBass": "เบสเพอร์",
+  "tplMeowCat": "แมวเหมียว",
+  "tplPixelKitty": "คิตตี้พิกเซล"
 }

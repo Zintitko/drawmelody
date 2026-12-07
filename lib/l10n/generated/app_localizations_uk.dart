@@ -9,13 +9,13 @@ class AppLocalizationsUk extends AppLocalizations {
   AppLocalizationsUk([String locale = 'uk']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Творець Мелодій';
+  String get appName => 'Малюй Кота: Мяу Музика і Звуки';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Мяу Музика';
 
   @override
-  String get appTagline => 'Намалюй лінію — почуй мелодію';
+  String get appTagline => 'Намалюй кота — почуй няв-мелодію';
 
   @override
   String get skip => 'Пропустити';
@@ -161,7 +161,7 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Намалюй лінію — почуй мелодію у Draw Music: Творець Мелодій!';
+      'Малюй котиків та створюй няв-мелодії з «Малюй Кота: Мяу Музика і Звуки»!';
 
   @override
   String get privacyPolicy => 'Політика конфіденційності';
@@ -535,4 +535,19 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get rateApp => 'Оцінити додаток';
+
+  @override
+  String get instMeow => 'Няв';
+
+  @override
+  String get instKitty => 'Кошеня';
+
+  @override
+  String get instPurrBass => 'Мур-бас';
+
+  @override
+  String get tplMeowCat => 'Няв-кіт';
+
+  @override
+  String get tplPixelKitty => 'Піксель-котик';
 }

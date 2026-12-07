@@ -78,7 +78,10 @@ void main() {
     expect(midi.length, greaterThan(40));
   });
 
-  test('All 13 instruments render finite samples without NaN', () {
+  test('All 16 instruments (including Meow, Kitty, and Purr Bass) render finite samples without NaN', () {
+    expect(Instrument.values.length, 16);
+    expect(Instrument.chipOrder.first, Instrument.meow);
+    expect(BuiltInTemplates.all.first.id, 'tpl_meow_cat');
     for (final inst in Instrument.values) {
       final project = Project(
         strokes: [
@@ -156,20 +159,25 @@ void main() {
       final l10n = await AppLocalizations.delegate.load(locale);
       expect(l10n.appName, isNotEmpty);
       expect(l10n.appTagline, isNotEmpty);
-      expect(l10n.unlockFeatureTitle('Saxophone'), isNotEmpty);
+      expect(l10n.instMeow, isNotEmpty);
+      expect(l10n.instKitty, isNotEmpty);
+      expect(l10n.instPurrBass, isNotEmpty);
+      expect(l10n.tplMeowCat, isNotEmpty);
+      expect(l10n.tplPixelKitty, isNotEmpty);
+      expect(l10n.unlockFeatureTitle('Meow'), isNotEmpty);
     }
 
     final en = await AppLocalizations.delegate.load(const Locale('en'));
-    expect(en.appName, 'Draw Music: Melody Maker');
+    expect(en.appName, 'Draw Cat Music: Meow Sounds');
 
     final ar = await AppLocalizations.delegate.load(const Locale('ar'));
-    expect(ar.appName, contains('ارسم الموسيقى'));
+    expect(ar.appName, contains('قطة'));
 
     final esLatAm = await AppLocalizations.delegate.load(const Locale('es', '419'));
     expect(esLatAm.tabSettings, 'Configuración');
 
     final id = await AppLocalizations.delegate.load(const Locale('id'));
-    expect(id.appTagline, 'Gambar garis, dengar melodi');
+    expect(id.appTagline, contains('kucing'));
   });
 
   test('AppReviewService enforces App Store ID, positive milestone, and 3/year policy cap', () async {

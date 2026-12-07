@@ -9,13 +9,13 @@ class AppLocalizationsKo extends AppLocalizations {
   AppLocalizationsKo([String locale = 'ko']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: 멜로디 메이커';
+  String get appName => '고양이 그리기 음악: 야옹 사운드';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => '고양이 그리기 음악';
 
   @override
-  String get appTagline => '선을 그리면 멜로디가 들려요';
+  String get appTagline => '고양이를 그리면 야옹 멜로디가 들려요';
 
   @override
   String get skip => '건너뛰기';
@@ -157,7 +157,8 @@ class AppLocalizationsKo extends AppLocalizations {
   String get shareApp => '앱 공유하기';
 
   @override
-  String get shareAppText => '선을 그리면 멜로디가 들리는 Draw Music: 멜로디 메이커!';
+  String get shareAppText =>
+      '고양이 그리기 음악: 야옹 사운드로 귀여운 고양이 그림을 그리고 야옹 노래를 만들어 보세요!';
 
   @override
   String get privacyPolicy => '개인정보 처리방침';
@@ -527,4 +528,19 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get rateApp => '앱 평가하기';
+
+  @override
+  String get instMeow => '야옹';
+
+  @override
+  String get instKitty => '아기고양이';
+
+  @override
+  String get instPurrBass => '골골송 베이스';
+
+  @override
+  String get tplMeowCat => '야옹 고양이';
+
+  @override
+  String get tplPixelKitty => '픽셀 키티';
 }

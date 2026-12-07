@@ -1,7 +1,7 @@
-Vẽ một nét, nghe một giai điệu! Draw Music: Tạo Giai Điệu biến nét vẽ nguệch ngoạc của bạn thành âm nhạc sống động chỉ trong vài giây.
+Vẽ một nét, nghe một giai điệu! Draw Cat Music: Tiếng Mèo Kêu biến nét vẽ nguệch ngoạc của bạn thành âm nhạc sống động chỉ trong vài giây.
 
 • HAI CHẾ ĐỘ SÁNG TẠO: Nét vẽ tự do hoặc lưới Pixel vui nhộn.
-• 13 NHẠC CỤ: Phím êm, Guitar, Bass, 8-Bit, Marimba, Sáo, Đàn dây, Saxophone, Synth và Chuông.
+• 16 NHẠC CỤ: Phím êm, Guitar, Bass, 8-Bit, Marimba, Sáo, Đàn dây, Saxophone, Synth và Chuông.
 • NHỊP ĐỆM TRỐNG & BASS: Thêm bộ trống, bass và arpeggio chỉ với một chạm.
 • 11 ÂM GIAI & 12 GIỌNG: Mọi nét vẽ luôn hòa âm chuẩn xác.
 • XUẤT WAV & MIDI: Lưu âm thanh 44.1 kHz WAV hoặc tệp .mid ngay trên điện thoại.

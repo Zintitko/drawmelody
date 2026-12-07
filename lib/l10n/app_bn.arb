@@ -1,8 +1,8 @@
 {
   "@@locale": "bn",
-  "appName": "Draw Music: সুর নির্মাতা",
-  "appShortName": "Draw Music",
-  "appTagline": "রেখা আঁকুন, সুর শুনুন",
+  "appName": "Draw Cat Music: মিউ সুর",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "বিড়াল আঁকুন, মিউ সুর শুনুন",
   "skip": "এড়িয়ে যান",
   "next": "পরবর্তী",
   "getStarted": "শুরু করুন",
@@ -48,7 +48,7 @@
   "apply": "প্রয়োগ করুন",
   "sectionSupport": "সহায়তা",
   "shareApp": "অ্যাপ শেয়ার করুন",
-  "shareAppText": "Draw Music: সুর নির্মাতা দিয়ে রেখা আঁকুন ও সুর শুনুন!",
+  "shareAppText": "Draw Cat Music দিয়ে বিড়াল আঁকুন এবং মজার মিউ মিউজিক তৈরি করুন!",
   "privacyPolicy": "গোপনীয়তা নীতি",
   "appVersion": "অ্যাপ সংস্করণ {version}",
   "unlockFeatureTitle": "{feature} আনলক করুন",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "তারার ঘণ্টা",
   "tplJazzCat": "মধ্যরাতের স্যাক্স",
   "tplPixelHeart": "পিক্সেল হৃদস্পন্দন",
-  "rateApp": "অ্যাপ রেট করুন"
+  "rateApp": "অ্যাপ রেট করুন",
+  "instMeow": "মিউ",
+  "instKitty": "ছানা বিড়াল",
+  "instPurrBass": "পার বেস",
+  "tplMeowCat": "মিউ বিড়াল",
+  "tplPixelKitty": "পিক্সেল কিটি"
 }

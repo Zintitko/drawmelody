@@ -35,6 +35,10 @@ class Voice implements AudioSource {
     bellsP3 = _bellRatio3 * freq < partialLimit;
     chimeP2 = _chimeRatio2 * freq < partialLimit;
     chimeP3 = _chimeRatio3 * freq < partialLimit;
+    harmonic3Ok = 3.0 * freq < partialLimit;
+    harmonic4Ok = 4.0 * freq < partialLimit;
+    harmonic5Ok = 5.0 * freq < partialLimit;
+    svfMaxHz = sampleRate * 0.20;
 
     final omega =
         (math.min(instrument.cutoffHz, partialLimit) * 2.0 * math.pi) /
@@ -69,6 +73,8 @@ class Voice implements AudioSource {
   static const double _vibratoFade = 3.0;
   static const double _fluteVibrato = 0.003;
   static const double _reedVibrato = 0.002;
+  static const double _meowVibrato = 0.0065;
+  static const double _kittyVibrato = 0.008;
   static const double _keysDetune = 1.002;
   static const double _stringsDetune = 1.008;
   static const double _bellRatio2 = 2.756;
@@ -98,6 +104,10 @@ class Voice implements AudioSource {
   late final bool bellsP3;
   late final bool chimeP2;
   late final bool chimeP3;
+  late final bool harmonic3Ok;
+  late final bool harmonic4Ok;
+  late final bool harmonic5Ok;
+  late final double svfMaxHz;
 
   late final double b0;
   late final double b1;
@@ -115,6 +125,8 @@ class Voice implements AudioSource {
   double phase3 = 0.0;
   double z1 = 0.0;
   double z2 = 0.0;
+  double svfLow = 0.0;
+  double svfBand = 0.0;
   int frame = 0;
   int noiseSeed = 625341585;
   bool _finished = false;
@@ -161,21 +173,85 @@ class Voice implements AudioSource {
     }
   }
 
+  /// Chamberlin 2-pole resonant formant bandpass + warm fundamental mix to
+  /// sculpt glottal harmonics into a feline "m-ee-aa-ow" / "mew" vowel sweep.
+  double _applyCatFormant(double glottal, double formantHz, double qDamp) {
+    final fc = formantHz.clamp(180.0, svfMaxHz);
+    final f = 2.0 * math.sin(math.pi * fc / sampleRate);
+    svfLow += f * svfBand;
+    final high = glottal - svfLow - (qDamp * svfBand);
+    svfBand += f * high;
+    return (glottal * 0.34) + (svfBand * 0.78);
+  }
+
+  double _glottalPulse(double rad) {
+    double s = math.sin(rad) + (math.sin(2.0 * rad) * 0.60);
+    if (harmonic3Ok) s += math.sin(3.0 * rad) * 0.40;
+    if (harmonic4Ok) s += math.sin(4.0 * rad) * 0.25;
+    if (harmonic5Ok) s += math.sin(5.0 * rad) * 0.15;
+    return s * 0.62;
+  }
+
   double _oscillator() {
     double inc = phaseInc;
     final wave = instrument.wave;
+    final t = frame / sampleRate;
+
     if (wave == Wave.flute || wave == Wave.reed) {
       phase2 = (phase2 + vibratoInc) % 1.0;
       final depth = wave == Wave.reed ? _reedVibrato : _fluteVibrato;
       final ramp =
-          (((frame / sampleRate) - _vibratoDelayS) * _vibratoFade).clamp(0.0, 1.0);
+          ((t - _vibratoDelayS) * _vibratoFade).clamp(0.0, 1.0);
       inc *= (depth * ramp * math.sin(phase2 * _twoPi)) + 1.0;
+    } else if (wave == Wave.meow) {
+      // Feline "m-ee-ya-ow" pitch glide: upward onset scoop + arch + vocal vibrato
+      phase2 = (phase2 + (5.4 / sampleRate)) % 1.0;
+      final scoop = -0.095 * math.exp(-t / 0.032);
+      final arch = 0.042 * math.sin((t / 0.22).clamp(0.0, 1.0) * math.pi);
+      final vib = _meowVibrato *
+          ((t - 0.06) * 4.0).clamp(0.0, 1.0) *
+          math.sin(phase2 * _twoPi);
+      inc *= (1.0 + scoop + arch + vib);
+    } else if (wave == Wave.kitty) {
+      // Cute kitten "mew!" chirp: quick upward pitch chirp + bright shimmer vibrato
+      phase2 = (phase2 + (6.3 / sampleRate)) % 1.0;
+      final scoop = -0.125 * math.exp(-t / 0.020);
+      final chirp = 0.055 * math.sin((t / 0.15).clamp(0.0, 1.0) * math.pi);
+      final vib = _kittyVibrato *
+          ((t - 0.04) * 5.0).clamp(0.0, 1.0) *
+          math.sin(phase2 * _twoPi);
+      inc *= (1.0 + scoop + chirp + vib);
     }
 
     phase = (phase + inc) % 1.0;
     final rad = phase * _twoPi;
 
     switch (wave) {
+      case Wave.meow:
+        // Vowel sweep: "mee" (1850 Hz) -> "yaa" (2350 Hz) -> "oww" (760 Hz)
+        final open = math.sin((t / 0.12).clamp(0.0, 1.0) * math.pi);
+        final close = math.exp(-t / 0.19);
+        final formantHz = 740.0 + (1150.0 * close) + (560.0 * open);
+        final glottal = _glottalPulse(rad) + (_noise() * 0.018);
+        return _applyCatFormant(glottal, formantHz, 0.36);
+      case Wave.kitty:
+        // Baby kitten vowel sweep: "mii" (2600 Hz) -> "ew!" (1150 Hz)
+        final open = math.sin((t / 0.09).clamp(0.0, 1.0) * math.pi);
+        final close = math.exp(-t / 0.14);
+        final formantHz = 1080.0 + (1420.0 * close) + (620.0 * open);
+        final glottal = _glottalPulse(rad) + (_noise() * 0.022);
+        return _applyCatFormant(glottal, formantHz, 0.34);
+      case Wave.purrBass:
+        // Warm sub-bass modulated by a 25 Hz feline purr flutter
+        phase3 = (phase3 + 0.5 * inc) % 1.0;
+        final purrLfo = 0.5 + (0.5 * math.sin(t * _twoPi * 25.0));
+        final purrAmp = 0.74 + (0.26 * purrLfo);
+        final body = (math.sin(rad) * 0.60) +
+            (math.sin(phase3 * _twoPi) * 0.34) +
+            (_triangle(phase) * 0.22) +
+            (bright * 0.14 * math.sin(2.0 * rad)) +
+            (_noise() * 0.028 * purrLfo);
+        return body * purrAmp;
       case Wave.keys:
         phase2 = (phase2 + inc * _keysDetune) % 1.0;
         return math.sin(rad) +

@@ -83,6 +83,166 @@ class BuiltInTemplates {
 
   static final List<MelodyTemplate> _templates = [
     MelodyTemplate(
+      id: 'tpl_meow_cat',
+      title: 'Meow Cat',
+      category: 'Cat',
+      isHot: true,
+      project: Project(
+        id: 'tpl_meow_cat',
+        title: 'Meow Cat',
+        bpm: 124,
+        rootMidi: 52,
+        scale: MusicalScale.pentatonic,
+        beats: const Beats(kick: true, clap: true, hiHat: true, bass: true),
+        showFilledCells: false,
+        selectedInstrument: Instrument.meow,
+        background: const SolidColorBackground(colorValue: 0xFFFFF6EC),
+        strokes: [
+          // Cute cat face outline + pointy ears
+          _makeStroke(
+            Instrument.meow,
+            [
+              // Left ear
+              const NormPoint(0.24, 0.42),
+              const NormPoint(0.22, 0.16),
+              const NormPoint(0.38, 0.28),
+              // Forehead
+              const NormPoint(0.50, 0.26),
+              // Right ear
+              const NormPoint(0.62, 0.28),
+              const NormPoint(0.78, 0.16),
+              const NormPoint(0.76, 0.42),
+              // Lower cheeks & chin arc
+              ..._arc(0.50, 0.48, 0.26, 0.24, 10, 170, steps: 18),
+              const NormPoint(0.24, 0.42),
+            ],
+            brush: BrushType.marker,
+            widthPx: 13,
+          ),
+          // Happy cat eyes (^ ^)
+          _makeStroke(
+            Instrument.kitty,
+            _arc(0.38, 0.44, 0.05, 0.04, 195, 345, steps: 8),
+            brush: BrushType.pen,
+            widthPx: 10,
+          ),
+          _makeStroke(
+            Instrument.kitty,
+            _arc(0.62, 0.44, 0.05, 0.04, 195, 345, steps: 8),
+            brush: BrushType.pen,
+            widthPx: 10,
+          ),
+          // Cute "w" cat mouth
+          _makeStroke(
+            Instrument.kitty,
+            const [
+              NormPoint(0.43, 0.55),
+              NormPoint(0.465, 0.60),
+              NormPoint(0.50, 0.54),
+              NormPoint(0.535, 0.60),
+              NormPoint(0.57, 0.55),
+            ],
+            brush: BrushType.pen,
+            widthPx: 9,
+          ),
+          // Left & right whiskers
+          _makeStroke(
+            Instrument.chime,
+            const [NormPoint(0.10, 0.47), NormPoint(0.27, 0.50)],
+            brush: BrushType.pen,
+            widthPx: 7,
+          ),
+          _makeStroke(
+            Instrument.chime,
+            const [NormPoint(0.10, 0.56), NormPoint(0.27, 0.55)],
+            brush: BrushType.pen,
+            widthPx: 7,
+          ),
+          _makeStroke(
+            Instrument.chime,
+            const [NormPoint(0.73, 0.50), NormPoint(0.90, 0.47)],
+            brush: BrushType.pen,
+            widthPx: 7,
+          ),
+          _makeStroke(
+            Instrument.chime,
+            const [NormPoint(0.73, 0.55), NormPoint(0.90, 0.56)],
+            brush: BrushType.pen,
+            widthPx: 7,
+          ),
+          // Purring bass wave underneath
+          _makeStroke(
+            Instrument.purrBass,
+            _wave(0.12, 0.88, 0.84, 0.035, 3.0),
+            brush: BrushType.paintbrush,
+            widthPx: 12,
+          ),
+        ],
+      ),
+    ),
+    MelodyTemplate(
+      id: 'tpl_pixel_kitty',
+      title: 'Pixel Kitty',
+      category: 'Cat',
+      isHot: true,
+      project: Project(
+        id: 'tpl_pixel_kitty',
+        title: 'Pixel Kitty',
+        bpm: 132,
+        rootMidi: 53,
+        scale: MusicalScale.major,
+        beats: const Beats(kick: true, snare: true, hiHat: true, arpeggio: true),
+        showFilledCells: true,
+        selectedInstrument: Instrument.kitty,
+        background: const SolidColorBackground(colorValue: 0xFFFFF0F6),
+        strokes: [
+          // Pixel cat ears & head silhouette
+          _makeStroke(
+            Instrument.kitty,
+            const [
+              NormPoint(0.24, 0.46),
+              NormPoint(0.24, 0.20),
+              NormPoint(0.38, 0.32),
+              NormPoint(0.62, 0.32),
+              NormPoint(0.76, 0.20),
+              NormPoint(0.76, 0.46),
+              NormPoint(0.68, 0.64),
+              NormPoint(0.32, 0.64),
+              NormPoint(0.24, 0.46),
+            ],
+          ),
+          // Pixel eyes & nose
+          _makeStroke(
+            Instrument.eightBit,
+            const [NormPoint(0.38, 0.45), NormPoint(0.40, 0.45)],
+          ),
+          _makeStroke(
+            Instrument.eightBit,
+            const [NormPoint(0.60, 0.45), NormPoint(0.62, 0.45)],
+          ),
+          _makeStroke(
+            Instrument.meow,
+            const [
+              NormPoint(0.46, 0.54),
+              NormPoint(0.50, 0.51),
+              NormPoint(0.54, 0.54),
+            ],
+          ),
+          // Bouncy purr bassline
+          _makeStroke(
+            Instrument.purrBass,
+            const [
+              NormPoint(0.10, 0.82),
+              NormPoint(0.30, 0.76),
+              NormPoint(0.50, 0.82),
+              NormPoint(0.70, 0.76),
+              NormPoint(0.90, 0.82),
+            ],
+          ),
+        ],
+      ),
+    ),
+    MelodyTemplate(
       id: 'tpl_mushroom',
       title: 'Mushroom Pop',
       category: 'Doodle',

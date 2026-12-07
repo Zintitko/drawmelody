@@ -1,4 +1,4 @@
 Disegna una linea, ascolta una melodia! Draw Music trasforma i tuoi disegni in brani reali in pochi secondi.
 
-• MODALITÀ LINEA E PIXEL, 13 strumenti, batteria di accompagnamento e 11 scale musicali.
+• MODALITÀ LINEA E PIXEL, 16 strumenti, batteria di accompagnamento e 11 scale musicali.
 • Esporta audio WAV (44,1 kHz) e file MIDI (.mid) direttamente sul dispositivo.

@@ -1,4 +1,4 @@
 Zeichne eine Linie, höre eine Melodie! Mit Draw Music entstehen aus einfachen Strichen in Sekunden echte Songs.
 
-• LINIEN- & PIXEL-MODUS, 13 Instrumente, Begleit-Beats und 11 Tonleitern.
+• LINIEN- & PIXEL-MODUS, 16 Instrumente, Begleit-Beats und 11 Tonleitern.
 • Offline-Export als 44,1 kHz WAV-Audio oder Standard-MIDI (.mid).

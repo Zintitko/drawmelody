@@ -1,8 +1,8 @@
 {
   "@@locale": "hi",
-  "appName": "Draw Music: धुन निर्माता",
-  "appShortName": "Draw Music",
-  "appTagline": "रेखा खींचें, मधुर धुन सुनें",
+  "appName": "Draw Cat Music: म्याऊँ आवाज़",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "बिल्ली बनाएँ, म्याऊँ धुन सुनें",
   "skip": "छोड़ें",
   "next": "अगला",
   "getStarted": "शुरू करें",
@@ -48,7 +48,7 @@
   "apply": "लागू करें",
   "sectionSupport": "सहायता",
   "shareApp": "ऐप शेयर करें",
-  "shareAppText": "Draw Music: धुन निर्माता के साथ रेखा खींचें और धुन सुनें!",
+  "shareAppText": "Draw Cat Music के साथ बिल्ली ड्रा करें और प्यारी म्याऊँ धुन बनाएँ!",
   "privacyPolicy": "गोपनीयता नीति",
   "appVersion": "ऐप संस्करण {version}",
   "unlockFeatureTitle": "{feature} अनलॉक करें",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "तारों की घंटी",
   "tplJazzCat": "मिडनाइट सैक्स",
   "tplPixelHeart": "पिक्सेल धड़कन",
-  "rateApp": "ऐप को रेट करें"
+  "rateApp": "ऐप को रेट करें",
+  "instMeow": "म्याऊँ",
+  "instKitty": "किटी",
+  "instPurrBass": "पर्र बास",
+  "tplMeowCat": "म्याऊँ बिल्ली",
+  "tplPixelKitty": "पिक्सेल किटी"
 }

@@ -120,7 +120,7 @@ class _SettingTabState extends State<SettingTab> {
         const SizedBox(height: 24),
         Center(
           child: Text(
-            l10n.appVersion('1.0.4'),
+            l10n.appVersion('1.0.5'),
             style: const TextStyle(
               fontSize: 12,
               fontWeight: FontWeight.w600,

@@ -9,13 +9,13 @@ class AppLocalizationsFil extends AppLocalizations {
   AppLocalizationsFil([String locale = 'fil']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Gawa ng Melodiya';
+  String get appName => 'Draw Cat Music: Tunog ng Pusa';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Gumuhit ng linya, makinig ng melodiya';
+  String get appTagline => 'Gumuhit ng pusa, marinig ang meow';
 
   @override
   String get skip => 'Laktawan';
@@ -162,7 +162,7 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Gumuhit ng linya, makinig ng melodiya gamit ang Draw Music: Melody Maker!';
+      'Gumuhit ng pusa at gumawa ng meow music gamit ang Draw Cat Music!';
 
   @override
   String get privacyPolicy => 'Patakaran sa Privacy';
@@ -535,4 +535,19 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get rateApp => 'I-rate ang app';
+
+  @override
+  String get instMeow => 'Meow';
+
+  @override
+  String get instKitty => 'Kuting';
+
+  @override
+  String get instPurrBass => 'Purr Bass';
+
+  @override
+  String get tplMeowCat => 'Pusang Meow';
+
+  @override
+  String get tplPixelKitty => 'Pixel Kuting';
 }

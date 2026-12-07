@@ -1,8 +1,8 @@
 {
   "@@locale": "ar",
-  "appName": "ارسم الموسيقى: صانع الألحان",
-  "appShortName": "ارسم الموسيقى",
-  "appTagline": "ارسم خطاً، واسمع لحناً",
+  "appName": "ارسم قطة: موسيقى وأصوات مواء",
+  "appShortName": "موسيقى القطط",
+  "appTagline": "ارسم قطة واسمع لحن المواء فوراً",
   "skip": "تخطي",
   "next": "التالي",
   "getStarted": "ابدأ الآن",
@@ -48,7 +48,7 @@
   "apply": "تطبيق",
   "sectionSupport": "الدعم",
   "shareApp": "مشاركة التطبيق",
-  "shareAppText": "ارسم خطاً واسمع لحناً مع تطبيق ارسم الموسيقى: صانع الألحان!",
+  "shareAppText": "ارسم قطة واسمع لحن المواء مع تطبيق ارسم قطة: موسيقى وأصوات مواء!",
   "privacyPolicy": "سياسة الخصوصية",
   "appVersion": "إصدار التطبيق {version}",
   "unlockFeatureTitle": "فتح {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "أجراس النجوم",
   "tplJazzCat": "ساكس منتصف الليل",
   "tplPixelHeart": "نبض البكسل",
-  "rateApp": "تقييم التطبيق"
+  "rateApp": "تقييم التطبيق",
+  "instMeow": "مواء",
+  "instKitty": "قطة صغيرة",
+  "instPurrBass": "باس الخرخرة",
+  "tplMeowCat": "قطة المواء",
+  "tplPixelKitty": "قطة بكسل"
 }

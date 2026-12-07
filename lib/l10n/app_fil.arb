@@ -1,8 +1,8 @@
 {
   "@@locale": "fil",
-  "appName": "Draw Music: Gawa ng Melodiya",
-  "appShortName": "Draw Music",
-  "appTagline": "Gumuhit ng linya, makinig ng melodiya",
+  "appName": "Draw Cat Music: Tunog ng Pusa",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Gumuhit ng pusa, marinig ang meow",
   "skip": "Laktawan",
   "next": "Susunod",
   "getStarted": "Magsimula",
@@ -48,7 +48,7 @@
   "apply": "Ilapat",
   "sectionSupport": "Suporta",
   "shareApp": "Ibahagi ang app",
-  "shareAppText": "Gumuhit ng linya, makinig ng melodiya gamit ang Draw Music: Melody Maker!",
+  "shareAppText": "Gumuhit ng pusa at gumawa ng meow music gamit ang Draw Cat Music!",
   "privacyPolicy": "Patakaran sa Privacy",
   "appVersion": "BERSYON NG APP {version}",
   "unlockFeatureTitle": "I-unlock ang {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Tunog ng Bituin",
   "tplJazzCat": "Hatinggabing Sax",
   "tplPixelHeart": "Tibok ng Pixel",
-  "rateApp": "I-rate ang app"
+  "rateApp": "I-rate ang app",
+  "instMeow": "Meow",
+  "instKitty": "Kuting",
+  "instPurrBass": "Purr Bass",
+  "tplMeowCat": "Pusang Meow",
+  "tplPixelKitty": "Pixel Kuting"
 }

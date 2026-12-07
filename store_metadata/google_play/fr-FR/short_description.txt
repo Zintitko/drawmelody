@@ -1,1 +1,1 @@
-Tracez une ligne, écoutez une mélodie ! Créez des sons, beats, WAV et MIDI.
+Dessine un chat, écoute sa mélodie miaou ! Piano chat, beats & export WAV/MIDI.

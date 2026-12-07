@@ -9,13 +9,13 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appName => '画音乐：旋律创作器';
+  String get appName => '画猫音乐：喵喵声音旋律创作';
 
   @override
-  String get appShortName => '画音乐';
+  String get appShortName => '画猫音乐';
 
   @override
-  String get appTagline => '画一条线，听一段旋律';
+  String get appTagline => '画一只小猫，听一段喵喵旋律';
 
   @override
   String get skip => '跳过';
@@ -157,7 +157,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get shareApp => '分享应用';
 
   @override
-  String get shareAppText => '用“画音乐：旋律创作器”，画一条线，听一段旋律！';
+  String get shareAppText => '用《画猫音乐：喵喵声音旋律创作》画出可爱猫咪，听它唱出动听旋律！';
 
   @override
   String get privacyPolicy => '隐私政策';
@@ -527,6 +527,21 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get rateApp => '为应用评分';
+
+  @override
+  String get instMeow => '喵喵';
+
+  @override
+  String get instKitty => '小奶猫';
+
+  @override
+  String get instPurrBass => '呼噜贝斯';
+
+  @override
+  String get tplMeowCat => '喵喵猫咪';
+
+  @override
+  String get tplPixelKitty => '像素小猫';
 }
 
 /// The translations for Chinese, using the Han script (`zh_Hant`).
@@ -534,13 +549,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   AppLocalizationsZhHant() : super('zh_Hant');
 
   @override
-  String get appName => '畫音樂：旋律創作器';
+  String get appName => '畫貓音樂：喵喵聲音旋律創作';
 
   @override
-  String get appShortName => '畫音樂';
+  String get appShortName => '畫貓音樂';
 
   @override
-  String get appTagline => '畫一條線，聽一段旋律';
+  String get appTagline => '畫一隻小貓，聽一段喵喵旋律';
 
   @override
   String get skip => '略過';
@@ -682,7 +697,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get shareApp => '分享應用程式';
 
   @override
-  String get shareAppText => '用「畫音樂：旋律創作器」，畫一條線，聽一段旋律！';
+  String get shareAppText => '用《畫貓音樂：喵喵聲音旋律創作》畫出可愛貓咪，聽牠唱出動聽旋律！';
 
   @override
   String get privacyPolicy => '隱私權政策';
@@ -1052,4 +1067,19 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get rateApp => '為應用程式評分';
+
+  @override
+  String get instMeow => '喵喵';
+
+  @override
+  String get instKitty => '小奶貓';
+
+  @override
+  String get instPurrBass => '呼嚕貝斯';
+
+  @override
+  String get tplMeowCat => '喵喵貓咪';
+
+  @override
+  String get tplPixelKitty => '像素小貓';
 }

@@ -1,8 +1,8 @@
 {
   "@@locale": "vi",
-  "appName": "Draw Music: Tạo Giai Điệu",
-  "appShortName": "Draw Music",
-  "appTagline": "Vẽ một nét, nghe một giai điệu",
+  "appName": "Draw Cat Music: Tiếng Mèo Kêu",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Vẽ mèo xinh, nghe nhạc meo meo",
   "skip": "Bỏ qua",
   "next": "Tiếp theo",
   "getStarted": "Bắt đầu",
@@ -48,7 +48,7 @@
   "apply": "Áp dụng",
   "sectionSupport": "Hỗ trợ",
   "shareApp": "Chia sẻ ứng dụng",
-  "shareAppText": "Vẽ một nét, nghe một giai điệu cùng Draw Music: Tạo Giai Điệu!",
+  "shareAppText": "Vẽ mèo xinh và tạo giai điệu meo meo cực vui với Draw Cat Music!",
   "privacyPolicy": "Chính sách bảo mật",
   "appVersion": "PHIÊN BẢN {version}",
   "unlockFeatureTitle": "Mở khóa {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Chuông Sao Đêm",
   "tplJazzCat": "Sax Nửa Đêm",
   "tplPixelHeart": "Nhịp Tim Pixel",
-  "rateApp": "Đánh giá ứng dụng"
+  "rateApp": "Đánh giá ứng dụng",
+  "instMeow": "Meo Meo",
+  "instKitty": "Mèo Con",
+  "instPurrBass": "Bass Gừ Gừ",
+  "tplMeowCat": "Mèo Meo Meo",
+  "tplPixelKitty": "Mèo Pixel"
 }

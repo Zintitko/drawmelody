@@ -9,13 +9,13 @@ class AppLocalizationsId extends AppLocalizations {
   AppLocalizationsId([String locale = 'id']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Pembuat Melodi';
+  String get appName => 'Draw Cat Music: Suara Meong';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Gambar garis, dengar melodi';
+  String get appTagline => 'Gambar kucing, dengar melodi meong';
 
   @override
   String get skip => 'Lewati';
@@ -161,7 +161,7 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Gambar garis, dengar melodi dengan Draw Music: Pembuat Melodi!';
+      'Gambar kucing & buat lagu meong lucu dengan Draw Cat Music: Suara Meong!';
 
   @override
   String get privacyPolicy => 'Kebijakan Privasi';
@@ -535,4 +535,19 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get rateApp => 'Beri Rating Aplikasi';
+
+  @override
+  String get instMeow => 'Meong';
+
+  @override
+  String get instKitty => 'Anak Kucing';
+
+  @override
+  String get instPurrBass => 'Bass Dengkuran';
+
+  @override
+  String get tplMeowCat => 'Kucing Meong';
+
+  @override
+  String get tplPixelKitty => 'Kucing Piksel';
 }

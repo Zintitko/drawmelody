@@ -1,8 +1,8 @@
 {
   "@@locale": "it",
-  "appName": "Draw Music: Crea Melodie",
-  "appShortName": "Draw Music",
-  "appTagline": "Disegna una linea, ascolta una melodia",
+  "appName": "Draw Cat Music: Suoni Miao",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Disegna un gatto, ascolta musica miao",
   "skip": "Salta",
   "next": "Avanti",
   "getStarted": "Inizia",
@@ -48,7 +48,7 @@
   "apply": "Applica",
   "sectionSupport": "Supporto",
   "shareApp": "Condividi app",
-  "shareAppText": "Disegna una linea e ascolta una melodia con Draw Music: Crea Melodie!",
+  "shareAppText": "Disegna un gatto e crea melodie miao con Draw Cat Music: Suoni Miao!",
   "privacyPolicy": "Informativa sulla privacy",
   "appVersion": "VERSIONE APP {version}",
   "unlockFeatureTitle": "Sblocca {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Campane Stellate",
   "tplJazzCat": "Sax di Mezzanotte",
   "tplPixelHeart": "Battito Pixel",
-  "rateApp": "Valuta l’app"
+  "rateApp": "Valuta l’app",
+  "instMeow": "Miao",
+  "instKitty": "Gattino",
+  "instPurrBass": "Basso Fusa",
+  "tplMeowCat": "Gatto Miao",
+  "tplPixelKitty": "Gattino Pixel"
 }

@@ -1,7 +1,7 @@
 ¡Dibuja una línea y escucha una melodía! Con Draw Music: Crea Melodías transformas tus dibujos en música real al instante, sin necesidad de saber teoría musical.
 
 • DOS MODOS CREATIVOS: Traza líneas libres o crea ritmos en modo píxel.
-• 13 INSTRUMENTOS: Piano suave, Guitarra, Bajo, 8-Bit, Marimba, Flauta, Cuerdas, Saxofón, Sintetizador cálido, Campanas y más.
+• 16 INSTRUMENTOS: Piano suave, Guitarra, Bajo, 8-Bit, Marimba, Flauta, Cuerdas, Saxofón, Sintetizador cálido, Campanas y más.
 • RITMOS DE FONDO: Agrega batería (bombo, tarola, palmas, hi-hat), bajo y arpegios con un toque.
 • SIEMPRE AFINADO: 11 escalas musicales (Pentatónica, Mayor, Menor, Blues y más) y 12 tonalidades.
 • EXPORTA WAV Y MIDI: Guarda grabaciones en 44.1 kHz WAV o archivos .mid para tu DAW favorito.

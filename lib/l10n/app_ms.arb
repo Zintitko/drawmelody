@@ -1,8 +1,8 @@
 {
   "@@locale": "ms",
-  "appName": "Draw Music: Pencipta Melodi",
-  "appShortName": "Draw Music",
-  "appTagline": "Lukis garis, dengar melodi",
+  "appName": "Draw Cat Music: Bunyi Miaw",
+  "appShortName": "Draw Cat Music",
+  "appTagline": "Lukis kucing, dengar melodi miaw",
   "skip": "Langkau",
   "next": "Seterusnya",
   "getStarted": "Mula Sekarang",
@@ -48,7 +48,7 @@
   "apply": "Guna",
   "sectionSupport": "Sokongan",
   "shareApp": "Kongsi aplikasi",
-  "shareAppText": "Lukis garis, dengar melodi dengan Draw Music: Pencipta Melodi!",
+  "shareAppText": "Lukis kucing dan cipta lagu miaw comel dengan Draw Cat Music: Bunyi Miaw!",
   "privacyPolicy": "Dasar Privasi",
   "appVersion": "VERSI APLIKASI {version}",
   "unlockFeatureTitle": "Buka kunci {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Loceng Bintang",
   "tplJazzCat": "Saksofon Tengah Malam",
   "tplPixelHeart": "Degupan Piksel",
-  "rateApp": "Nilai aplikasi"
+  "rateApp": "Nilai aplikasi",
+  "instMeow": "Miaw",
+  "instKitty": "Anak Kucing",
+  "instPurrBass": "Bes Dengkur",
+  "tplMeowCat": "Kucing Miaw",
+  "tplPixelKitty": "Kucing Piksel"
 }

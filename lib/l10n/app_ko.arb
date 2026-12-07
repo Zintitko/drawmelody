@@ -1,8 +1,8 @@
 {
   "@@locale": "ko",
-  "appName": "Draw Music: 멜로디 메이커",
-  "appShortName": "Draw Music",
-  "appTagline": "선을 그리면 멜로디가 들려요",
+  "appName": "고양이 그리기 음악: 야옹 사운드",
+  "appShortName": "고양이 그리기 음악",
+  "appTagline": "고양이를 그리면 야옹 멜로디가 들려요",
   "skip": "건너뛰기",
   "next": "다음",
   "getStarted": "시작하기",
@@ -48,7 +48,7 @@
   "apply": "적용",
   "sectionSupport": "지원",
   "shareApp": "앱 공유하기",
-  "shareAppText": "선을 그리면 멜로디가 들리는 Draw Music: 멜로디 메이커!",
+  "shareAppText": "고양이 그리기 음악: 야옹 사운드로 귀여운 고양이 그림을 그리고 야옹 노래를 만들어 보세요!",
   "privacyPolicy": "개인정보 처리방침",
   "appVersion": "앱 버전 {version}",
   "unlockFeatureTitle": "{feature} 잠금 해제",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "별빛 차임",
   "tplJazzCat": "미드나잇 색소폰",
   "tplPixelHeart": "픽셀 심장박동",
-  "rateApp": "앱 평가하기"
+  "rateApp": "앱 평가하기",
+  "instMeow": "야옹",
+  "instKitty": "아기고양이",
+  "instPurrBass": "골골송 베이스",
+  "tplMeowCat": "야옹 고양이",
+  "tplPixelKitty": "픽셀 키티"
 }

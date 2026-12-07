@@ -9,13 +9,13 @@ class AppLocalizationsNl extends AppLocalizations {
   AppLocalizationsNl([String locale = 'nl']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Melodiemaker';
+  String get appName => 'Draw Cat Music: Miauw Geluiden';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Teken een lijn, hoor een melodie';
+  String get appTagline => 'Teken een kat, hoor een miauw-melodie';
 
   @override
   String get skip => 'Overslaan';
@@ -161,7 +161,7 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Teken een lijn en hoor een melodie met Draw Music: Melodiemaker!';
+      'Teken een kat en maak schattige miauw-muziek met Draw Cat Music: Miauw Geluiden!';
 
   @override
   String get privacyPolicy => 'Privacybeleid';
@@ -536,4 +536,19 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get rateApp => 'App beoordelen';
+
+  @override
+  String get instMeow => 'Miauw';
+
+  @override
+  String get instKitty => 'Kitten';
+
+  @override
+  String get instPurrBass => 'Spin-Bas';
+
+  @override
+  String get tplMeowCat => 'Miauw Kat';
+
+  @override
+  String get tplPixelKitty => 'Pixel Kitten';
 }

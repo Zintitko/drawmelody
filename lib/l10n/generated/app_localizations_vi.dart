@@ -9,13 +9,13 @@ class AppLocalizationsVi extends AppLocalizations {
   AppLocalizationsVi([String locale = 'vi']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Tạo Giai Điệu';
+  String get appName => 'Draw Cat Music: Tiếng Mèo Kêu';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Draw Cat Music';
 
   @override
-  String get appTagline => 'Vẽ một nét, nghe một giai điệu';
+  String get appTagline => 'Vẽ mèo xinh, nghe nhạc meo meo';
 
   @override
   String get skip => 'Bỏ qua';
@@ -160,7 +160,7 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Vẽ một nét, nghe một giai điệu cùng Draw Music: Tạo Giai Điệu!';
+      'Vẽ mèo xinh và tạo giai điệu meo meo cực vui với Draw Cat Music!';
 
   @override
   String get privacyPolicy => 'Chính sách bảo mật';
@@ -534,4 +534,19 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get rateApp => 'Đánh giá ứng dụng';
+
+  @override
+  String get instMeow => 'Meo Meo';
+
+  @override
+  String get instKitty => 'Mèo Con';
+
+  @override
+  String get instPurrBass => 'Bass Gừ Gừ';
+
+  @override
+  String get tplMeowCat => 'Mèo Meo Meo';
+
+  @override
+  String get tplPixelKitty => 'Mèo Pixel';
 }

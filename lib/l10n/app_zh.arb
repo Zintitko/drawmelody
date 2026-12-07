@@ -1,8 +1,8 @@
 {
   "@@locale": "zh",
-  "appName": "画音乐：旋律创作器",
-  "appShortName": "画音乐",
-  "appTagline": "画一条线，听一段旋律",
+  "appName": "画猫音乐：喵喵声音旋律创作",
+  "appShortName": "画猫音乐",
+  "appTagline": "画一只小猫，听一段喵喵旋律",
   "skip": "跳过",
   "next": "下一步",
   "getStarted": "开始创作",
@@ -48,7 +48,7 @@
   "apply": "应用",
   "sectionSupport": "支持",
   "shareApp": "分享应用",
-  "shareAppText": "用“画音乐：旋律创作器”，画一条线，听一段旋律！",
+  "shareAppText": "用《画猫音乐：喵喵声音旋律创作》画出可爱猫咪，听它唱出动听旋律！",
   "privacyPolicy": "隐私政策",
   "appVersion": "应用版本 {version}",
   "unlockFeatureTitle": "解锁 {feature}",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "星空风铃",
   "tplJazzCat": "午夜萨克斯",
   "tplPixelHeart": "像素心跳",
-  "rateApp": "为应用评分"
+  "rateApp": "为应用评分",
+  "instMeow": "喵喵",
+  "instKitty": "小奶猫",
+  "instPurrBass": "呼噜贝斯",
+  "tplMeowCat": "喵喵猫咪",
+  "tplPixelKitty": "像素小猫"
 }

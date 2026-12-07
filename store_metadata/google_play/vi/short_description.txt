@@ -1,1 +1,1 @@
-Vẽ một nét, nghe một giai điệu! Biến nét vẽ & pixel thành nhạc, WAV và MIDI.
+Vẽ mèo nghe nhạc meo meo! Đàn piano mèo, làm beat pixel và xuất WAV/MIDI.

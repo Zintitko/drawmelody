@@ -9,13 +9,13 @@ class AppLocalizationsRu extends AppLocalizations {
   AppLocalizationsRu([String locale = 'ru']) : super(locale);
 
   @override
-  String get appName => 'Draw Music: Создатель Мелодий';
+  String get appName => 'Рисуй Кота: Мяу Музыка и Звуки';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => 'Мяу Музыка';
 
   @override
-  String get appTagline => 'Нарисуй линию — услышь мелодию';
+  String get appTagline => 'Нарисуй кота — услышь мяу-мелодию';
 
   @override
   String get skip => 'Пропустить';
@@ -161,7 +161,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get shareAppText =>
-      'Нарисуй линию — услышь мелодию в Draw Music: Создатель Мелодий!';
+      'Рисуй котиков и создавай мяу-мелодии в приложении «Рисуй Кота: Мяу Музыка и Звуки»!';
 
   @override
   String get privacyPolicy => 'Политика конфиденциальности';
@@ -534,4 +534,19 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get rateApp => 'Оценить приложение';
+
+  @override
+  String get instMeow => 'Мяу';
+
+  @override
+  String get instKitty => 'Котёнок';
+
+  @override
+  String get instPurrBass => 'Мур-бас';
+
+  @override
+  String get tplMeowCat => 'Мяу-кот';
+
+  @override
+  String get tplPixelKitty => 'Пиксель-котик';
 }

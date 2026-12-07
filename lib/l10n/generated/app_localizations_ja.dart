@@ -9,13 +9,13 @@ class AppLocalizationsJa extends AppLocalizations {
   AppLocalizationsJa([String locale = 'ja']) : super(locale);
 
   @override
-  String get appName => 'Draw Music：メロディメーカー';
+  String get appName => '猫を描く音楽：にゃー鳴き声メロディ';
 
   @override
-  String get appShortName => 'Draw Music';
+  String get appShortName => '猫を描く音楽';
 
   @override
-  String get appTagline => '線を描けば、メロディが響く';
+  String get appTagline => '猫を描けば、にゃーとメロディが響く';
 
   @override
   String get skip => 'スキップ';
@@ -157,7 +157,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get shareApp => 'アプリを共有';
 
   @override
-  String get shareAppText => '線を描けばメロディが響く！Draw Music：メロディメーカー';
+  String get shareAppText => '『猫を描く音楽：にゃー鳴き声メロディ』で猫の絵を描いて可愛いニャー音楽を作ろう！';
 
   @override
   String get privacyPolicy => 'プライバシーポリシー';
@@ -527,4 +527,19 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get rateApp => 'アプリを評価する';
+
+  @override
+  String get instMeow => 'ニャー';
+
+  @override
+  String get instKitty => 'こねこ';
+
+  @override
+  String get instPurrBass => 'ゴロゴロベース';
+
+  @override
+  String get tplMeowCat => 'ニャーキャット';
+
+  @override
+  String get tplPixelKitty => 'ドットこねこ';
 }

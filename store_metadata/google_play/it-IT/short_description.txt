@@ -1,1 +1,1 @@
-Disegna una linea, ascolta una melodia! Trasforma schizzi e pixel in WAV e MIDI.
+Disegna un gatto, ascolta musica miao! Piano gatto, beat pixel ed export WAV.

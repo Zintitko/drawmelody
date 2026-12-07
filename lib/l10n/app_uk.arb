@@ -1,8 +1,8 @@
 {
   "@@locale": "uk",
-  "appName": "Draw Music: Творець Мелодій",
-  "appShortName": "Draw Music",
-  "appTagline": "Намалюй лінію — почуй мелодію",
+  "appName": "Малюй Кота: Мяу Музика і Звуки",
+  "appShortName": "Мяу Музика",
+  "appTagline": "Намалюй кота — почуй няв-мелодію",
   "skip": "Пропустити",
   "next": "Далі",
   "getStarted": "Почати",
@@ -48,7 +48,7 @@
   "apply": "Застосувати",
   "sectionSupport": "Підтримка",
   "shareApp": "Поділитися додатком",
-  "shareAppText": "Намалюй лінію — почуй мелодію у Draw Music: Творець Мелодій!",
+  "shareAppText": "Малюй котиків та створюй няв-мелодії з «Малюй Кота: Мяу Музика і Звуки»!",
   "privacyPolicy": "Політика конфіденційності",
   "appVersion": "ВЕРСІЯ ДОДАТКА {version}",
   "unlockFeatureTitle": "Відкрити «{feature}»",
@@ -161,5 +161,10 @@
   "tplStarryChimes": "Зоряні дзвони",
   "tplJazzCat": "Опівнічний сакс",
   "tplPixelHeart": "Піксельний пульс",
-  "rateApp": "Оцінити додаток"
+  "rateApp": "Оцінити додаток",
+  "instMeow": "Няв",
+  "instKitty": "Кошеня",
+  "instPurrBass": "Мур-бас",
+  "tplMeowCat": "Няв-кіт",
+  "tplPixelKitty": "Піксель-котик"
 }
